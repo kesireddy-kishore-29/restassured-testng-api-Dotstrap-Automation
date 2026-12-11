@@ -1,0 +1,34 @@
+[ {
+  "sequence" : 1,
+  "startedAt" : "2026-12-08T13:25:15.691063583Z",
+  "durationMs" : 494,
+  "method" : "GET",
+  "pathTemplate" : "/v1/accounts/me",
+  "url" : "http://localhost:7070/v1/accounts/me",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "X-Correlation-Id" : "qa-3d2e2392-bf05-4295-89f0-233cad7d9494",
+    "Content-Type" : "application/json"
+  },
+  "status" : 401,
+  "responseHeaders" : {
+    "Date" : "Tue, 08 Dec 2026 13:25:16 GMT",
+    "Content-Type" : "application/problem+json",
+    "X-Correlation-Id" : "qa-3d2e2392-bf05-4295-89f0-233cad7d9494",
+    "X-Content-Type-Options" : "nosniff",
+    "X-Frame-Options" : "DENY",
+    "Content-Security-Policy" : "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy" : "no-referrer",
+    "Strict-Transport-Security" : "max-age=31536000; includeSubDomains",
+    "Cache-Control" : "no-store",
+    "Vary" : "Origin",
+    "RateLimit-Limit" : "60",
+    "RateLimit-Remaining" : "59",
+    "RateLimit-Reset" : "10",
+    "WWW-Authenticate" : "Bearer error=\"invalid_token\"",
+    "Content-Length" : "231"
+  },
+  "responseBody" : "{\"type\":\"https://reference-service.example/problems/invalid-token\",\"title\":\"Invalid token\",\"status\":401,\"detail\":\"The token is not recognised.\",\"instance\":\"/v1/accounts/me\",\"correlationId\":\"qa-3d2e2392-bf05-4295-89f0-233cad7d9494\"}",
+  "correlationId" : "qa-3d2e2392-bf05-4295-89f0-233cad7d9494",
+  "contractViolations" : [ ]
+} ]

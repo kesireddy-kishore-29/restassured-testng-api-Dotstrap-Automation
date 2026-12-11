@@ -1,0 +1,25 @@
+#5 DELETE http://localhost:7070/v1/accounts/me
+correlation: qa-7394ec53-972a-47d9-af24-7d8d1fa6902d
+
+--- request headers ---
+Accept: application/json
+X-Fault: unavailable-once
+X-Fault-Key: 9c972617-0357-4dc7-b159-8d64dd813e61
+X-Correlation-Id: qa-7394ec53-972a-47d9-af24-7d8d1fa6902d
+Content-Type: application/json
+
+--- response: 503 in 26 ms ---
+Date: Fri, 11 Dec 2026 18:22:17 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-7394ec53-972a-47d9-af24-7d8d1fa6902d
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+Retry-After: 1
+Content-Length: 259
+
+{"type":"https://reference-service.example/problems/fault-injected","title":"Service unavailable (injected)","status":503,"detail":"Injected outage; retry after 1 second.","instance":"/v1/accounts/me","correlationId":"qa-7394ec53-972a-47d9-af24-7d8d1fa6902d"}

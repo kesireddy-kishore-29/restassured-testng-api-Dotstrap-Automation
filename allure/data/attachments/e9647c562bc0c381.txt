@@ -1,0 +1,31 @@
+#4 POST http://localhost:7070/v1/conversations
+correlation: qa-b21b67cf-e3ea-4369-95ae-4b85a6e9cf24
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-b21b67cf-e3ea-4369-95ae-4b85a6e9cf24
+Content-Type: application/json
+
+--- request body ---
+{"recipientHandle":"qa-c228f3a4d0e0","subject":"Contract check","message":"Hello"}
+
+--- response: 201 in 79 ms ---
+Date: Fri, 11 Dec 2026 18:22:15 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-b21b67cf-e3ea-4369-95ae-4b85a6e9cf24
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 59
+RateLimit-Reset: 10
+X-Served-Region: eu
+Location: /v1/conversations/cnv_5d038f98-138c-4869-be6d-8a48c5ef8887
+X-Data-Region: eu
+Content-Length: 237
+
+{"id":"cnv_5d038f98-138c-4869-be6d-8a48c5ef8887","subject":"Contract check","status":"open","region":"eu","participants":["qa-726298d10385","qa-c228f3a4d0e0"],"messageCount":1,"unreadCount":0,"createdAt":"2026-12-11T18:22:15.221482908Z"}

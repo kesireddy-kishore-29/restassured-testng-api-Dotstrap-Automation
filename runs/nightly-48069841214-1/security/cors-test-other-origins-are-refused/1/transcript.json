@@ -1,0 +1,63 @@
+[ {
+  "sequence" : 1,
+  "startedAt" : "2026-12-08T13:25:21.749246278Z",
+  "durationMs" : 438,
+  "method" : "OPTIONS",
+  "pathTemplate" : "/v1/accounts/me",
+  "url" : "http://localhost:7070/v1/accounts/me",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "Access-Control-Request-Method" : "GET",
+    "Origin" : "https://evil.example",
+    "Access-Control-Request-Headers" : "Authorization",
+    "X-Correlation-Id" : "qa-e81e9077-2f49-49cb-94ef-ce339b876780",
+    "Content-Type" : "application/json"
+  },
+  "status" : 403,
+  "responseHeaders" : {
+    "Date" : "Tue, 08 Dec 2026 13:25:22 GMT",
+    "Content-Type" : "application/problem+json",
+    "X-Correlation-Id" : "qa-e81e9077-2f49-49cb-94ef-ce339b876780",
+    "X-Content-Type-Options" : "nosniff",
+    "X-Frame-Options" : "DENY",
+    "Content-Security-Policy" : "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy" : "no-referrer",
+    "Strict-Transport-Security" : "max-age=31536000; includeSubDomains",
+    "Cache-Control" : "no-store",
+    "Vary" : "Origin",
+    "Content-Length" : "258"
+  },
+  "responseBody" : "{\"type\":\"https://reference-service.example/problems/cors-origin-denied\",\"title\":\"Origin not allowed\",\"status\":403,\"detail\":\"Origin 'https://evil.example' is not allowed.\",\"instance\":\"/v1/accounts/me\",\"correlationId\":\"qa-e81e9077-2f49-49cb-94ef-ce339b876780\"}",
+  "correlationId" : "qa-e81e9077-2f49-49cb-94ef-ce339b876780",
+  "contractViolations" : [ ]
+}, {
+  "sequence" : 2,
+  "startedAt" : "2026-12-08T13:25:23.761435449Z",
+  "durationMs" : 16,
+  "method" : "GET",
+  "pathTemplate" : "/health",
+  "url" : "http://localhost:7070/health",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "Origin" : "https://evil.example",
+    "X-Correlation-Id" : "qa-e7a09695-b9d4-496e-80dd-ae29662b0afc",
+    "Content-Type" : "application/json"
+  },
+  "status" : 200,
+  "responseHeaders" : {
+    "Date" : "Tue, 08 Dec 2026 13:25:23 GMT",
+    "Content-Type" : "application/json",
+    "X-Correlation-Id" : "qa-e7a09695-b9d4-496e-80dd-ae29662b0afc",
+    "X-Content-Type-Options" : "nosniff",
+    "X-Frame-Options" : "DENY",
+    "Content-Security-Policy" : "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy" : "no-referrer",
+    "Strict-Transport-Security" : "max-age=31536000; includeSubDomains",
+    "Cache-Control" : "no-store",
+    "Vary" : "Origin",
+    "Content-Length" : "95"
+  },
+  "responseBody" : "{\"status\":\"UP\",\"version\":\"1.0.0\",\"region\":\"eu\",\"regions\":[\"in\",\"eu\",\"us\"],\"faultsEnabled\":true}",
+  "correlationId" : "qa-e7a09695-b9d4-496e-80dd-ae29662b0afc",
+  "contractViolations" : [ ]
+} ]

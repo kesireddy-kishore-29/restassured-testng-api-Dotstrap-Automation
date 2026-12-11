@@ -1,0 +1,25 @@
+#5 GET http://localhost:7070/v1/conversations
+correlation: qa-1fc5e86d-f27f-4413-93e6-d64e0b997271
+
+--- request headers ---
+Accept: application/json
+X-Fault: unavailable-once
+X-Fault-Key: a74f307e-3c73-4c24-8c13-3f644c611f70
+X-Correlation-Id: qa-1fc5e86d-f27f-4413-93e6-d64e0b997271
+Content-Type: application/json
+
+--- response: 503 in 29 ms ---
+Date: Fri, 11 Dec 2026 18:22:17 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-1fc5e86d-f27f-4413-93e6-d64e0b997271
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+Retry-After: 1
+Content-Length: 261
+
+{"type":"https://reference-service.example/problems/fault-injected","title":"Service unavailable (injected)","status":503,"detail":"Injected outage; retry after 1 second.","instance":"/v1/conversations","correlationId":"qa-1fc5e86d-f27f-4413-93e6-d64e0b997271"}

@@ -1,0 +1,29 @@
+#5 POST http://localhost:7070/v1/conversations/cnv_24e961c1-deda-4c8b-baa4-ac22bf85e861/messages
+correlation: qa-58e3baed-cb4d-4ea1-a6d2-fc60855a5813
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-58e3baed-cb4d-4ea1-a6d2-fc60855a5813
+Content-Type: application/json
+
+--- request body ---
+{"body":" "}
+
+--- response: 422 in 17 ms ---
+Date: Fri, 11 Dec 2026 18:22:18 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-58e3baed-cb4d-4ea1-a6d2-fc60855a5813
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 363
+
+{"type":"https://reference-service.example/problems/validation-failed","title":"Validation failed","status":422,"detail":"One or more fields are invalid.","instance":"/v1/conversations/cnv_24e961c1-deda-4c8b-baa4-ac22bf85e861/messages","correlationId":"qa-58e3baed-cb4d-4ea1-a6d2-fc60855a5813","errors":[{"field":"body","message":"1-2000 characters, not blank"}]}

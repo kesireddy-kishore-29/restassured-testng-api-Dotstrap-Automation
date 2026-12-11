@@ -1,0 +1,28 @@
+#6 POST http://localhost:7070/v1/auth/token
+correlation: qa-7034d1c2-ed11-4763-8d55-79e5f0d0a93b
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-7034d1c2-ed11-4763-8d55-79e5f0d0a93b
+Content-Type: application/json
+
+--- request body ---
+{"handle":"qa-5b4e9f09f7ed","password":"****"}
+
+--- response: 401 in 14 ms ---
+Date: Fri, 11 Dec 2026 18:22:17 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-7034d1c2-ed11-4763-8d55-79e5f0d0a93b
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 600
+RateLimit-Remaining: 572
+RateLimit-Reset: 8
+Content-Length: 242
+
+{"type":"https://reference-service.example/problems/invalid-credentials","title":"Invalid credentials","status":401,"detail":"Handle or password is wrong.","instance":"/v1/auth/token","correlationId":"qa-7034d1c2-ed11-4763-8d55-79e5f0d0a93b"}

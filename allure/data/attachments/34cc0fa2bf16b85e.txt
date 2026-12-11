@@ -1,0 +1,26 @@
+#3 GET http://localhost:7070/v1/conversations/cnv_does-not-exist/messages
+correlation: qa-7febd13a-7a69-48bd-b2e5-fc605774e4cd
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-7febd13a-7a69-48bd-b2e5-fc605774e4cd
+Content-Type: application/json
+
+--- response: 404 in 17 ms ---
+Date: Fri, 11 Dec 2026 18:22:19 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-7febd13a-7a69-48bd-b2e5-fc605774e4cd
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 59
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 262
+
+{"type":"https://reference-service.example/problems/not-found","title":"Not found","status":404,"detail":"No conversation 'cnv_does-not-exist'.","instance":"/v1/conversations/cnv_does-not-exist/messages","correlationId":"qa-7febd13a-7a69-48bd-b2e5-fc605774e4cd"}

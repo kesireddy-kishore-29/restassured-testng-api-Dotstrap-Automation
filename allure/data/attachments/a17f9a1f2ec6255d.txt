@@ -1,0 +1,26 @@
+#5 GET http://localhost:7070/v1/accounts/me
+correlation: qa-e0367796-5edd-430c-ac61-0c4dfc71e8f1
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-e0367796-5edd-430c-ac61-0c4dfc71e8f1
+Content-Type: application/json
+
+--- response: 200 in 11 ms ---
+Date: Fri, 11 Dec 2026 18:22:09 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-e0367796-5edd-430c-ac61-0c4dfc71e8f1
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 59
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 181
+
+{"id":"acc_e0221639-a877-42e2-8e16-3e572fd9328a","handle":"qa-286186385904","displayName":"QA 286186385904","region":"eu","role":"user","createdAt":"2026-12-11T18:22:09.397916869Z"}

@@ -1,0 +1,28 @@
+#8 POST http://localhost:7070/v1/auth/token
+correlation: qa-df2db75c-621e-4634-a229-56025ca0d4e0
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-df2db75c-621e-4634-a229-56025ca0d4e0
+Content-Type: application/json
+
+--- request body ---
+{"handle":"qa-8f4de6485160","password":"****"}
+
+--- response: 200 in 10 ms ---
+Date: Fri, 11 Dec 2026 18:22:17 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-df2db75c-621e-4634-a229-56025ca0d4e0
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 600
+RateLimit-Remaining: 591
+RateLimit-Reset: 9
+Content-Length: 153
+
+{"accessToken":"****","tokenType":"Bearer","expiresIn":900,"accountId":"acc_5b748bb7-97ef-453a-9612-f0c2de7e2670"}

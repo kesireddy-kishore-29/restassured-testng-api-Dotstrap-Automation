@@ -1,0 +1,26 @@
+#5 GET http://localhost:7070/v1/credits/ledger
+correlation: qa-666cc9d7-da1a-4c37-a8d9-3561b37d7f46
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-666cc9d7-da1a-4c37-a8d9-3561b37d7f46
+Content-Type: application/json
+
+--- response: 200 in 46 ms ---
+Date: Fri, 11 Dec 2026 18:22:15 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-666cc9d7-da1a-4c37-a8d9-3561b37d7f46
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 57
+RateLimit-Reset: 10
+X-Served-Region: in
+Content-Length: 398
+
+{"items":[{"id":"led_a06edbf8-3e86-42af-99d6-3c9e8b332e53","type":"grant","amount":5,"balanceAfter":5,"reference":"welcome-grant","createdAt":"2026-12-11T18:22:14.581570604Z"},{"id":"led_3b9ae623-b316-41c7-bc70-aaf66d880607","type":"purchase","amount":10,"balanceAfter":15,"reference":"pur_714fe784-df6e-4b8d-9ef2-eebb232b923b","createdAt":"2026-12-11T18:22:15.299411228Z"}],"total":2,"balance":15}

@@ -1,0 +1,29 @@
+#26 POST http://localhost:7070/v1/conversations/cnv_a704acc3-f773-4c8d-8d52-f319262cecdc/messages
+correlation: qa-89158be6-64e5-4835-8f5e-d01d6b4ed9af
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-89158be6-64e5-4835-8f5e-d01d6b4ed9af
+Content-Type: application/json
+
+--- request body ---
+{"body":"One more thing"}
+
+--- response: 409 in 6 ms ---
+Date: Fri, 11 Dec 2026 18:22:17 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-89158be6-64e5-4835-8f5e-d01d6b4ed9af
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 51
+RateLimit-Reset: 10
+X-Served-Region: us
+Content-Length: 329
+
+{"type":"https://reference-service.example/problems/conversation-closed","title":"Conversation closed","status":409,"detail":"The conversation has been closed and accepts no more messages.","instance":"/v1/conversations/cnv_a704acc3-f773-4c8d-8d52-f319262cecdc/messages","correlationId":"qa-89158be6-64e5-4835-8f5e-d01d6b4ed9af"}

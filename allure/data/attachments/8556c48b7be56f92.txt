@@ -1,0 +1,29 @@
+#3 PATCH http://localhost:7070/v1/accounts/me
+correlation: qa-acfe2ed3-e1ce-484b-8537-fbb372051f6d
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-acfe2ed3-e1ce-484b-8537-fbb372051f6d
+Content-Type: application/json
+
+--- request body ---
+{"displayName":"Ava Lindqvist"}
+
+--- response: 200 in 45 ms ---
+Date: Fri, 11 Dec 2026 18:22:08 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-acfe2ed3-e1ce-484b-8537-fbb372051f6d
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 59
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 179
+
+{"id":"acc_897ed544-6d9a-41c5-a6ef-97df9c93eafc","handle":"qa-911b2d197d93","displayName":"Ava Lindqvist","region":"eu","role":"user","createdAt":"2026-12-11T18:22:08.501199066Z"}

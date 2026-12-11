@@ -1,0 +1,28 @@
+#2 POST http://localhost:7070/v1/accounts
+correlation: qa-61d76d44-5245-499c-a61c-08efb6955883
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-61d76d44-5245-499c-a61c-08efb6955883
+Content-Type: application/json
+
+--- request body ---
+{"handle":"qa-7acd6d2191b0","displayName":"Copy","password":"****","region":"eu"}
+
+--- response: 409 in 19 ms ---
+Date: Fri, 11 Dec 2026 18:22:08 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-61d76d44-5245-499c-a61c-08efb6955883
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 600
+RateLimit-Remaining: 586
+RateLimit-Reset: 9
+Content-Length: 245
+
+{"type":"https://reference-service.example/problems/handle-taken","title":"Handle already taken","status":409,"detail":"The handle 'qa-7acd6d2191b0' is in use.","instance":"/v1/accounts","correlationId":"qa-61d76d44-5245-499c-a61c-08efb6955883"}

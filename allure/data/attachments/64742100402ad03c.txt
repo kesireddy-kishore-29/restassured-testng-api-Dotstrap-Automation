@@ -1,0 +1,28 @@
+#5 POST http://localhost:7070/v1/accounts
+correlation: qa-2671f563-3eec-40e6-8b92-b8d7074e9a9c
+
+--- request headers ---
+Accept: application/json
+X-Fault: unavailable-once
+X-Fault-Key: eab1f17d-c2ea-4dc0-a121-bfb2e5b4cd1f
+X-Correlation-Id: qa-2671f563-3eec-40e6-8b92-b8d7074e9a9c
+Content-Type: application/json
+
+--- request body ---
+{"handle":"qa-5fb0bbaf5f61","displayName":"QA 5fb0bbaf5f61","password":"****","region":"eu"}
+
+--- response: 503 in 9 ms ---
+Date: Fri, 11 Dec 2026 18:22:15 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-2671f563-3eec-40e6-8b92-b8d7074e9a9c
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+Retry-After: 1
+Content-Length: 256
+
+{"type":"https://reference-service.example/problems/fault-injected","title":"Service unavailable (injected)","status":503,"detail":"Injected outage; retry after 1 second.","instance":"/v1/accounts","correlationId":"qa-2671f563-3eec-40e6-8b92-b8d7074e9a9c"}

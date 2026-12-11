@@ -1,0 +1,34 @@
+[ {
+  "sequence" : 1,
+  "startedAt" : "2026-12-07T11:44:43.591412903Z",
+  "durationMs" : 10,
+  "method" : "POST",
+  "pathTemplate" : "/v1/accounts",
+  "url" : "http://localhost:7070/v1/accounts",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "X-Correlation-Id" : "qa-337a21cf-7268-41d0-b5d1-5d115e29bd9d",
+    "Content-Type" : "application/json"
+  },
+  "requestBody" : "{\"handle\": ",
+  "status" : 400,
+  "responseHeaders" : {
+    "Date" : "Mon, 07 Dec 2026 11:44:43 GMT",
+    "Content-Type" : "application/problem+json",
+    "X-Correlation-Id" : "qa-337a21cf-7268-41d0-b5d1-5d115e29bd9d",
+    "X-Content-Type-Options" : "nosniff",
+    "X-Frame-Options" : "DENY",
+    "Content-Security-Policy" : "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy" : "no-referrer",
+    "Strict-Transport-Security" : "max-age=31536000; includeSubDomains",
+    "Cache-Control" : "no-store",
+    "Vary" : "Origin",
+    "RateLimit-Limit" : "600",
+    "RateLimit-Remaining" : "587",
+    "RateLimit-Reset" : "9",
+    "Content-Length" : "253"
+  },
+  "responseBody" : "{\"type\":\"https://reference-service.example/problems/malformed-json\",\"title\":\"Malformed JSON body\",\"status\":400,\"detail\":\"The body is not valid JSON for this operation.\",\"instance\":\"/v1/accounts\",\"correlationId\":\"qa-337a21cf-7268-41d0-b5d1-5d115e29bd9d\"}",
+  "correlationId" : "qa-337a21cf-7268-41d0-b5d1-5d115e29bd9d",
+  "contractViolations" : [ ]
+} ]

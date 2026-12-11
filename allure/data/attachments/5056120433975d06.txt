@@ -1,0 +1,28 @@
+#5 POST http://localhost:7070/v1/conversations/cnv_a34a2751-ada9-46ed-b07a-651a4fa4ca9f/messages
+correlation: qa-e9d84ac8-ca49-4cbb-9d13-9a4f84e34539
+
+--- request headers ---
+Accept: application/json
+X-Fault: unavailable-once
+X-Fault-Key: c1a3952f-01d9-4c71-922c-5d6eae0f59ca
+X-Correlation-Id: qa-e9d84ac8-ca49-4cbb-9d13-9a4f84e34539
+Content-Type: application/json
+
+--- request body ---
+{"body":"Hi"}
+
+--- response: 503 in 37 ms ---
+Date: Fri, 11 Dec 2026 18:22:18 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-e9d84ac8-ca49-4cbb-9d13-9a4f84e34539
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+Retry-After: 1
+Content-Length: 311
+
+{"type":"https://reference-service.example/problems/fault-injected","title":"Service unavailable (injected)","status":503,"detail":"Injected outage; retry after 1 second.","instance":"/v1/conversations/cnv_a34a2751-ada9-46ed-b07a-651a4fa4ca9f/messages","correlationId":"qa-e9d84ac8-ca49-4cbb-9d13-9a4f84e34539"}

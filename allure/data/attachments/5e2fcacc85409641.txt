@@ -1,0 +1,31 @@
+#19 POST http://localhost:7070/v1/credits/purchases
+correlation: qa-44b2e29b-2bda-4fad-a0b0-b4c2cde0fc0d
+
+--- request headers ---
+Accept: application/json
+Idempotency-Key: qa-d10a41cd573c4f028249aaa1c847e51b
+X-Correlation-Id: qa-44b2e29b-2bda-4fad-a0b0-b4c2cde0fc0d
+Content-Type: application/json
+
+--- request body ---
+{"packId":"pack-10"}
+
+--- response: 201 in 35 ms ---
+Date: Fri, 11 Dec 2026 18:22:16 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-44b2e29b-2bda-4fad-a0b0-b4c2cde0fc0d
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 59
+RateLimit-Reset: 10
+X-Served-Region: us
+Location: /v1/credits/purchases/pur_e9f8df39-c51c-42c4-b0b7-4fb1e4c06513
+Content-Length: 144
+
+{"id":"pur_e9f8df39-c51c-42c4-b0b7-4fb1e4c06513","packId":"pack-10","credits":10,"balanceAfter":95,"createdAt":"2026-12-11T18:22:16.760727189Z"}

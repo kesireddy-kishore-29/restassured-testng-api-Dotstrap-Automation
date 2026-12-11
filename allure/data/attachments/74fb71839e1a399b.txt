@@ -1,0 +1,29 @@
+#6 PATCH http://localhost:7070/v1/accounts/me
+correlation: qa-64503ae3-38bb-48d3-9d2d-e14e4428d9a9
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-64503ae3-38bb-48d3-9d2d-e14e4428d9a9
+Content-Type: application/json
+
+--- request body ---
+{"displayName":"Ava Contract"}
+
+--- response: 200 in 29 ms ---
+Date: Fri, 11 Dec 2026 18:22:15 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-64503ae3-38bb-48d3-9d2d-e14e4428d9a9
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 178
+
+{"id":"acc_8a80a77d-99d4-4204-b072-86dccd15d07c","handle":"qa-874b47e217b8","displayName":"Ava Contract","region":"eu","role":"user","createdAt":"2026-12-11T18:22:14.571151937Z"}

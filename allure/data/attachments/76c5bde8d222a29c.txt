@@ -1,0 +1,26 @@
+#14 POST http://localhost:7070/v1/conversations/cnv_57015f23-0225-4c1a-821c-d7fa469a2118/read
+correlation: qa-5ac032f6-d9d1-45e3-bc7e-51c80634e485
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-5ac032f6-d9d1-45e3-bc7e-51c80634e485
+Content-Type: application/json
+
+--- response: 200 in 28 ms ---
+Date: Fri, 11 Dec 2026 18:22:15 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-5ac032f6-d9d1-45e3-bc7e-51c80634e485
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 54
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 77
+
+{"conversationId":"cnv_57015f23-0225-4c1a-821c-d7fa469a2118","unreadCount":0}

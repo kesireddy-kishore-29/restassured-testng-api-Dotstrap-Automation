@@ -1,0 +1,31 @@
+#4 POST http://localhost:7070/v1/conversations
+correlation: qa-7236e788-c8bd-427f-b8d0-156c548edc63
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-7236e788-c8bd-427f-b8d0-156c548edc63
+Content-Type: application/json
+
+--- request body ---
+{"recipientHandle":"qa-e061c5e6afe7","subject":"Error contract","message":"Hi"}
+
+--- response: 201 in 24 ms ---
+Date: Fri, 11 Dec 2026 18:22:18 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-7236e788-c8bd-427f-b8d0-156c548edc63
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 59
+RateLimit-Reset: 10
+X-Served-Region: eu
+Location: /v1/conversations/cnv_271c8098-62eb-4984-91e6-35695b390733
+X-Data-Region: eu
+Content-Length: 237
+
+{"id":"cnv_271c8098-62eb-4984-91e6-35695b390733","subject":"Error contract","status":"open","region":"eu","participants":["qa-51cfa72a47ca","qa-e061c5e6afe7"],"messageCount":1,"unreadCount":0,"createdAt":"2026-12-11T18:22:18.026277791Z"}

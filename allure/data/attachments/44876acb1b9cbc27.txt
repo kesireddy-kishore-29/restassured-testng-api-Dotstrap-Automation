@@ -1,0 +1,26 @@
+#1 DELETE http://localhost:7070/v1/accounts/me
+correlation: qa-aa4f60bb-023e-4e7c-a18c-40d1be209255
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-aa4f60bb-023e-4e7c-a18c-40d1be209255
+Content-Type: application/json
+
+--- response: 401 in 31 ms ---
+Date: Fri, 11 Dec 2026 18:22:15 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-aa4f60bb-023e-4e7c-a18c-40d1be209255
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 600
+RateLimit-Remaining: 576
+RateLimit-Reset: 9
+WWW-Authenticate: Bearer
+Content-Length: 250
+
+{"type":"https://reference-service.example/problems/unauthenticated","title":"Authentication required","status":401,"detail":"Send Authorization: Bearer <token>.","instance":"/v1/accounts/me","correlationId":"qa-aa4f60bb-023e-4e7c-a18c-40d1be209255"}

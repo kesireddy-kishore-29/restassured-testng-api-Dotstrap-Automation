@@ -1,0 +1,26 @@
+#21 GET http://localhost:7070/v1/conversations
+correlation: qa-134db437-db63-4aca-b4f7-e9d8f07aadfa
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-134db437-db63-4aca-b4f7-e9d8f07aadfa
+Content-Type: application/json
+
+--- response: 200 in 6 ms ---
+Date: Fri, 11 Dec 2026 18:22:17 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-134db437-db63-4aca-b4f7-e9d8f07aadfa
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 56
+RateLimit-Reset: 10
+X-Served-Region: in
+Content-Length: 22
+
+{"items":[],"total":0}

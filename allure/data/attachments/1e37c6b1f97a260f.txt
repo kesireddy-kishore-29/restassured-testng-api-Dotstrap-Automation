@@ -1,0 +1,31 @@
+#5 POST http://localhost:7070/v1/conversations
+correlation: qa-81e01325-e4b5-4746-87fe-c0692ce5c10d
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-81e01325-e4b5-4746-87fe-c0692ce5c10d
+Content-Type: application/json
+
+--- request body ---
+{"recipientHandle":"qa-c4501f96a91b","subject":"Project kickoff","message":"Hi Ben, got a minute?"}
+
+--- response: 201 in 26 ms ---
+Date: Fri, 11 Dec 2026 18:22:16 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-81e01325-e4b5-4746-87fe-c0692ce5c10d
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 59
+RateLimit-Reset: 10
+X-Served-Region: eu
+Location: /v1/conversations/cnv_a704acc3-f773-4c8d-8d52-f319262cecdc
+X-Data-Region: us
+Content-Length: 238
+
+{"id":"cnv_a704acc3-f773-4c8d-8d52-f319262cecdc","subject":"Project kickoff","status":"open","region":"us","participants":["qa-ec6af2734661","qa-c4501f96a91b"],"messageCount":1,"unreadCount":0,"createdAt":"2026-12-11T18:22:16.167633017Z"}

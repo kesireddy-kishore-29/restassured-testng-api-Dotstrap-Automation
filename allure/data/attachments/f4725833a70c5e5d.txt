@@ -1,0 +1,30 @@
+#5 POST http://localhost:7070/v1/credits/purchases
+correlation: qa-5b40f9a6-3b7e-486b-80e1-c85ebac01998
+
+--- request headers ---
+Accept: application/json
+Idempotency-Key: qa-e1df9f14de424f289d11e0ab2bb576c6
+X-Correlation-Id: qa-5b40f9a6-3b7e-486b-80e1-c85ebac01998
+Content-Type: application/json
+
+--- request body ---
+{"packId":"pack-0"}
+
+--- response: 422 in 8 ms ---
+Date: Fri, 11 Dec 2026 18:22:19 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-5b40f9a6-3b7e-486b-80e1-c85ebac01998
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 315
+
+{"type":"https://reference-service.example/problems/validation-failed","title":"Validation failed","status":422,"detail":"One or more fields are invalid.","instance":"/v1/credits/purchases","correlationId":"qa-5b40f9a6-3b7e-486b-80e1-c85ebac01998","errors":[{"field":"packId","message":"one of: pack-10, pack-50"}]}

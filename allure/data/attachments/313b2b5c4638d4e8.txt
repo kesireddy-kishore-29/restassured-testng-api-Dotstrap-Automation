@@ -1,0 +1,26 @@
+#19 GET http://localhost:7070/v1/admin/stats
+correlation: qa-2d6bbb64-8ad9-44d8-99b9-fc11fb1fadd6
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-2d6bbb64-8ad9-44d8-99b9-fc11fb1fadd6
+Content-Type: application/json
+
+--- response: 403 in 20 ms ---
+Date: Fri, 11 Dec 2026 18:22:15 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-2d6bbb64-8ad9-44d8-99b9-fc11fb1fadd6
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 49
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 215
+
+{"type":"https://reference-service.example/problems/forbidden","title":"Forbidden","status":403,"detail":"Administrators only.","instance":"/v1/admin/stats","correlationId":"qa-2d6bbb64-8ad9-44d8-99b9-fc11fb1fadd6"}

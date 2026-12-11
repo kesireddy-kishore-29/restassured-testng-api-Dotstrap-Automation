@@ -1,0 +1,26 @@
+#5 POST http://localhost:7070/v1/conversations/cnv_b1e00f3b-2418-402b-baf7-b6aede438a1e/close
+correlation: qa-3798082f-37e0-425f-8d5e-1bd4cde8eff7
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-3798082f-37e0-425f-8d5e-1bd4cde8eff7
+Content-Type: application/json
+
+--- response: 200 in 10 ms ---
+Date: Fri, 11 Dec 2026 18:22:09 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-3798082f-37e0-425f-8d5e-1bd4cde8eff7
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 283
+
+{"id":"cnv_b1e00f3b-2418-402b-baf7-b6aede438a1e","subject":"Quick question","status":"closed","region":"eu","participants":["qa-8d73cb704576","qa-7d009763080e"],"messageCount":1,"unreadCount":0,"createdAt":"2026-12-11T18:22:08.970636339Z","closedAt":"2026-12-11T18:22:09.074905706Z"}

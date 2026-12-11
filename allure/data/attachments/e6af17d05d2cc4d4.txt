@@ -1,0 +1,29 @@
+#5 POST http://localhost:7070/v1/conversations/cnv_30ded61a-123f-4b3d-a708-97bb4fe33d51/messages
+correlation: qa-8a142616-6b39-40fb-b397-0b36b8231ee7
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-8a142616-6b39-40fb-b397-0b36b8231ee7
+Content-Type: application/json
+
+--- request body ---
+{"broken": 
+
+--- response: 400 in 40 ms ---
+Date: Fri, 11 Dec 2026 18:22:18 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-8a142616-6b39-40fb-b397-0b36b8231ee7
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 308
+
+{"type":"https://reference-service.example/problems/malformed-json","title":"Malformed JSON body","status":400,"detail":"The body is not valid JSON for this operation.","instance":"/v1/conversations/cnv_30ded61a-123f-4b3d-a708-97bb4fe33d51/messages","correlationId":"qa-8a142616-6b39-40fb-b397-0b36b8231ee7"}

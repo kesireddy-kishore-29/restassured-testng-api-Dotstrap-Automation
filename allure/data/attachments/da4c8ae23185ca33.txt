@@ -1,0 +1,26 @@
+#77 POST http://localhost:7070/v1/conversations/cnv_03665d0d-d8b0-4757-ae71-fd1ef96755fb/close
+correlation: qa-e21be1f3-628a-4d5b-8c1d-7af0b879734a
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-e21be1f3-628a-4d5b-8c1d-7af0b879734a
+Content-Type: application/json
+
+--- response: 429 in 3 ms ---
+Date: Fri, 11 Dec 2026 18:22:20 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-e21be1f3-628a-4d5b-8c1d-7af0b879734a
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 0
+RateLimit-Reset: 8
+Retry-After: 8
+Content-Length: 290
+
+{"type":"https://reference-service.example/problems/rate-limited","title":"Too many requests","status":429,"detail":"Slow down; retry after 8 second(s).","instance":"/v1/conversations/cnv_03665d0d-d8b0-4757-ae71-fd1ef96755fb/close","correlationId":"qa-e21be1f3-628a-4d5b-8c1d-7af0b879734a"}

@@ -1,0 +1,30 @@
+#5 POST http://localhost:7070/v1/credits/purchases
+correlation: qa-ba77520c-7e5e-41ec-9e98-c95fefdd16ca
+
+--- request headers ---
+Accept: application/json
+Idempotency-Key: qa-1faec1e623b246039256395011b181d7
+X-Correlation-Id: qa-ba77520c-7e5e-41ec-9e98-c95fefdd16ca
+Content-Type: application/json
+
+--- request body ---
+{"broken": 
+
+--- response: 400 in 25 ms ---
+Date: Fri, 11 Dec 2026 18:22:18 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-ba77520c-7e5e-41ec-9e98-c95fefdd16ca
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 262
+
+{"type":"https://reference-service.example/problems/malformed-json","title":"Malformed JSON body","status":400,"detail":"The body is not valid JSON for this operation.","instance":"/v1/credits/purchases","correlationId":"qa-ba77520c-7e5e-41ec-9e98-c95fefdd16ca"}

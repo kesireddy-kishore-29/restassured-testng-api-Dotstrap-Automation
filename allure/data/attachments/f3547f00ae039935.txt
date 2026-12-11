@@ -1,0 +1,24 @@
+#1 POST https://restful-booker.herokuapp.com/booking
+correlation: qa-ae913389-1d7f-4214-9b49-038b9516a016
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-ae913389-1d7f-4214-9b49-038b9516a016
+Content-Type: application/json
+
+--- request body ---
+{"firstname":"Keep","lastname":"Guest-0bc572ea","totalprice":120,"depositpaid":true,"bookingdates":{"checkin":"2027-01-10","checkout":"2027-01-13"},"additionalneeds":"Breakfast"}
+
+--- response: 200 in 859 ms ---
+Content-Length: 206
+Content-Type: application/json; charset=utf-8
+Date: Fri, 11 Dec 2026 18:22:12 GMT
+Etag: W/"ce-eZqhCAsmUrfmurj4XxCW7LRfeIg"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=aLa8atHtmy2i1mKUgqanwS6QIu7TYCDrDwr9mP5%2Bjmk%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1797013332"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=aLa8atHtmy2i1mKUgqanwS6QIu7TYCDrDwr9mP5%2Bjmk%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1797013332"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"bookingid":683,"booking":{"firstname":"Keep","lastname":"Guest-0bc572ea","totalprice":120,"depositpaid":true,"bookingdates":{"checkin":"2027-01-10","checkout":"2027-01-13"},"additionalneeds":"Breakfast"}}

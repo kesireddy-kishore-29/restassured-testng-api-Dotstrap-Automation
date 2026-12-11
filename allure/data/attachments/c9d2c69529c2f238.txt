@@ -1,0 +1,29 @@
+#65 POST http://localhost:7070/v1/auth/token
+correlation: qa-39830010-ef87-4c89-9ea9-fcacd07fa4e9
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-39830010-ef87-4c89-9ea9-fcacd07fa4e9
+Content-Type: application/json
+
+--- request body ---
+{"handle":"qa-ddcf78681ee3","password":"****"}
+
+--- response: 429 in 20 ms ---
+Date: Fri, 11 Dec 2026 18:22:19 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-39830010-ef87-4c89-9ea9-fcacd07fa4e9
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 0
+RateLimit-Reset: 9
+Retry-After: 9
+Content-Length: 240
+
+{"type":"https://reference-service.example/problems/rate-limited","title":"Too many requests","status":429,"detail":"Slow down; retry after 9 second(s).","instance":"/v1/auth/token","correlationId":"qa-39830010-ef87-4c89-9ea9-fcacd07fa4e9"}

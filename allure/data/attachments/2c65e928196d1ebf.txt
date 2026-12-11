@@ -1,0 +1,29 @@
+#5 PATCH http://localhost:7070/v1/accounts/me
+correlation: qa-e3d83517-df9a-4d6e-8e6e-b7d59cc9fd40
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-e3d83517-df9a-4d6e-8e6e-b7d59cc9fd40
+Content-Type: application/json
+
+--- request body ---
+{"displayName":"   "}
+
+--- response: 422 in 36 ms ---
+Date: Fri, 11 Dec 2026 18:22:18 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-e3d83517-df9a-4d6e-8e6e-b7d59cc9fd40
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 316
+
+{"type":"https://reference-service.example/problems/validation-failed","title":"Validation failed","status":422,"detail":"One or more fields are invalid.","instance":"/v1/accounts/me","correlationId":"qa-e3d83517-df9a-4d6e-8e6e-b7d59cc9fd40","errors":[{"field":"displayName","message":"1-60 characters, not blank"}]}

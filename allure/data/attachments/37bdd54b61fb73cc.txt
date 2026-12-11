@@ -1,0 +1,21 @@
+#2 GET https://restful-booker.herokuapp.com/booking/695
+correlation: qa-b0b1d960-dee7-43a8-81a9-c0b83e1edeb5
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-b0b1d960-dee7-43a8-81a9-c0b83e1edeb5
+Content-Type: application/json
+
+--- response: 200 in 187 ms ---
+Content-Length: 181
+Content-Type: application/json; charset=utf-8
+Date: Fri, 11 Dec 2026 18:22:14 GMT
+Etag: W/"b5-/7e3Yfdyg+TX4EJeK7e77QuPYZQ"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=21uRaZ3WoGZtV%2Ft5kSgF6vgnKA5L9lmd3F7S7PRN%2BSA%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1797013334"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=21uRaZ3WoGZtV%2Ft5kSgF6vgnKA5L9lmd3F7S7PRN%2BSA%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1797013334"
+Server: Heroku
+Via: 1.1 heroku-router
+X-Powered-By: Express
+
+{"firstname":"Ada","lastname":"Guest-db6b0364","totalprice":240,"depositpaid":true,"bookingdates":{"checkin":"2027-01-10","checkout":"2027-01-13"},"additionalneeds":"Late check-in"}
