@@ -1,0 +1,29 @@
+#5 PATCH http://localhost:7070/v1/accounts/me
+correlation: qa-bcffc816-0c6a-4d9f-a6b8-4198678b8f22
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-bcffc816-0c6a-4d9f-a6b8-4198678b8f22
+Content-Type: text/plain; charset=ISO-8859-1
+
+--- request body ---
+plain=text
+
+--- response: 415 in 11 ms ---
+Date: Fri, 18 Dec 2026 08:28:18 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-bcffc816-0c6a-4d9f-a6b8-4198678b8f22
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 255
+
+{"type":"https://reference-service.example/problems/unsupported-media-type","title":"Unsupported media type","status":415,"detail":"Send the body as application/json.","instance":"/v1/accounts/me","correlationId":"qa-bcffc816-0c6a-4d9f-a6b8-4198678b8f22"}

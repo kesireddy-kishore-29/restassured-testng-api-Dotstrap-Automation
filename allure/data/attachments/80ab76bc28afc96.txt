@@ -1,0 +1,30 @@
+#1 POST http://localhost:7070/v1/credits/purchases
+correlation: qa-69bd915d-1049-4031-a9d8-c269a26215ce
+
+--- request headers ---
+Accept: application/json
+Idempotency-Key: qa-b0f283ec57e541228cad20b5f750f119
+X-Correlation-Id: qa-69bd915d-1049-4031-a9d8-c269a26215ce
+Content-Type: application/json
+
+--- request body ---
+{"packId":"pack-10"}
+
+--- response: 401 in 11 ms ---
+Date: Fri, 18 Dec 2026 08:28:18 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-69bd915d-1049-4031-a9d8-c269a26215ce
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 600
+RateLimit-Remaining: 462
+RateLimit-Reset: 8
+WWW-Authenticate: Bearer
+Content-Length: 256
+
+{"type":"https://reference-service.example/problems/unauthenticated","title":"Authentication required","status":401,"detail":"Send Authorization: Bearer <token>.","instance":"/v1/credits/purchases","correlationId":"qa-69bd915d-1049-4031-a9d8-c269a26215ce"}

@@ -1,0 +1,28 @@
+#5 POST http://localhost:7070/v1/accounts
+correlation: qa-b24323d1-6151-402d-9d12-e886dfd50d20
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-b24323d1-6151-402d-9d12-e886dfd50d20
+Content-Type: text/plain; charset=ISO-8859-1
+
+--- request body ---
+plain=text
+
+--- response: 415 in 25 ms ---
+Date: Fri, 18 Dec 2026 08:28:18 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-b24323d1-6151-402d-9d12-e886dfd50d20
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 600
+RateLimit-Remaining: 471
+RateLimit-Reset: 9
+Content-Length: 252
+
+{"type":"https://reference-service.example/problems/unsupported-media-type","title":"Unsupported media type","status":415,"detail":"Send the body as application/json.","instance":"/v1/accounts","correlationId":"qa-b24323d1-6151-402d-9d12-e886dfd50d20"}

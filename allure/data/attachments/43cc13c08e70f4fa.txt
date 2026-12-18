@@ -1,0 +1,29 @@
+#7 POST http://localhost:7070/v1/conversations/cnv_bdd4e120-9dc7-4226-83a4-fbccac2e148f/messages
+correlation: qa-02ac04b6-ed47-4b4a-a96f-c11aabf487c7
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-02ac04b6-ed47-4b4a-a96f-c11aabf487c7
+Content-Type: application/json
+
+--- request body ---
+{"body":"4"}
+
+--- response: 201 in 18 ms ---
+Date: Fri, 18 Dec 2026 08:28:19 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-02ac04b6-ed47-4b4a-a96f-c11aabf487c7
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 56
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 192
+
+{"id":"msg_2493f672-a31d-4697-ac4e-61e4fc33f8eb","conversationId":"cnv_bdd4e120-9dc7-4226-83a4-fbccac2e148f","sender":"qa-b4afe62f75e2","body":"4","createdAt":"2026-12-18T08:28:19.411597714Z"}

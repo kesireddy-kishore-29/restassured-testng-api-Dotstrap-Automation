@@ -1,0 +1,26 @@
+#8 GET http://localhost:7070/v1/conversations/cnv_54920c83-036d-4a66-be6e-bf248c63b3e0/messages
+correlation: qa-3e179417-a5fe-45ec-89ba-0b1e76f4df2a
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-3e179417-a5fe-45ec-89ba-0b1e76f4df2a
+Content-Type: application/json
+
+--- response: 200 in 10 ms ---
+Date: Fri, 18 Dec 2026 08:28:08 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-3e179417-a5fe-45ec-89ba-0b1e76f4df2a
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: us
+Content-Length: 234
+
+{"items":[{"id":"msg_167c2db6-4a57-4724-bb98-ba187a245163","conversationId":"cnv_54920c83-036d-4a66-be6e-bf248c63b3e0","sender":"qa-ad43cae9ddd0","body":"Hi Ben, got a minute?","createdAt":"2026-12-18T08:28:08.675801987Z"}],"total":1}

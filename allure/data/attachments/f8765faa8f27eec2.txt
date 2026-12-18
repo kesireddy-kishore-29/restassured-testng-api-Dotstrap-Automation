@@ -1,0 +1,27 @@
+#23 GET http://localhost:7070/v1/credits/ledger
+correlation: qa-629bb6d1-8208-45ea-9b96-d5442200a1a4
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-629bb6d1-8208-45ea-9b96-d5442200a1a4
+Content-Type: application/json
+
+--- response: 200 in 33 ms ---
+Date: Fri, 18 Dec 2026 08:28:08 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-629bb6d1-8208-45ea-9b96-d5442200a1a4
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 59
+RateLimit-Reset: 10
+X-Served-Region: us
+Content-Encoding: gzip
+Content-Length: 763
+
+{"items":[{"id":"led_0ea0a632-33e9-4116-a4d6-4b0a956cfc40","type":"grant","amount":5,"balanceAfter":5,"reference":"welcome-grant","createdAt":"2026-12-18T08:28:07.613189279Z"},{"id":"led_b5a7b759-dc26-4aea-8c76-400ab425fdc4","type":"purchase","amount":10,"balanceAfter":15,"reference":"pur_035320be-8a26-4a94-944a-5de0b356d4bd","createdAt":"2026-12-18T08:28:08.103307677Z"},{"id":"led_ee6d9397-a58c-4484-b541-36ce74c56103","type":"purchase","amount":10,"balanceAfter":25,"reference":"pur_6feaadf5-fec7-41b7-9adf-eb2217442979","createdAt":"2026-12-18T08:28:08.105704949Z"},{"id":"led_55132262-0bab-4975-9cda-f2911d23f2c2","type":"purchase","amount":10,"balanceAfter":35,"reference":"pur_fce5a96e-632c-4baf-8a1e-91d6c135751c","createdAt":"2026-12-18T08:28:08.106372213Z"},{"id":"led_cfffc9e0-6290-4991-b98f-d3a8de67e9b6","type":"purchase","amount":10,"balanceAfter":45,"reference":"pur_79ecf794-86a7-4a20-979b-fbcf5f80264b","createdAt":"2026-12-18T08:28:08.108823121Z"},{"id":"led_54e95e11-2c40-40ea-a17f-c047215ac8c4","type":"purchase","amount":10,"balanceAfter":55,"reference":"pur_d7cc75e3-d545-42aa-8d6d-4dc00b69151f","createdAt":"2026-12-18T08:28:08.117549831Z"},{"id":"led_28be5cab-b1a6-44c8-950c-074283e38876","type":"purchase","amount":10,"balanceAfter":65,"reference":"pur_afaaeb4e-750a-43a8-8807-420a560b28d1","createdAt":"2026-12-18T08:28:08.122857715Z"},{"id":"led_b1e2256e-736d-4608-b643-aa4025e0d4d8","type":"purchase","amount":10,"balanceAfter":75,"reference":"pur_1f1769a0-f502-40d1-bb51-a6cab9c05b82","createdAt":"2026-12-18T08:28:08.131872145Z"},{"id":"led_afcf8dec-f678-4b5e-aab1-e7b7aac3df54","type":"purchase","amount":10,"balanceAfter":85,"reference":"pur_da9d4de6-3895-48a6-9e44-974dc32b9a9b","createdAt":"2026-12-18T08:28:08.131977787Z"},{"id":"led_4b575766-9cd2-4f02-b469-d5fee35b5ebb","type":"purchase","amount":10,"balanceAfter":95,"reference":"pur_47507295-e499-4c25-b60b-aedea57ba823","createdAt":"2026-12-18T08:28:08.136363095Z"},{"id":"led_7237d237-b05f-4880-a302-595010989829","type":"purchase","amount":10,"balanceAfter":105,"reference":"pur_836f2c85-7085-4631-b8cc-2aca036d7e96","createdAt":"2026-12-18T08:28:08.142651189Z"}],"total":11,"balance":105}

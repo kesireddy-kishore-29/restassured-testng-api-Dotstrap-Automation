@@ -1,0 +1,31 @@
+#6 POST http://localhost:7070/v1/conversations
+correlation: qa-91526e4e-06bf-4494-bbdb-02fe02f2a648
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-91526e4e-06bf-4494-bbdb-02fe02f2a648
+Content-Type: application/json
+
+--- request body ---
+{"recipientHandle":"qa-a57459d5579d","subject":"Paid message","message":"Hi"}
+
+--- response: 201 in 7 ms ---
+Date: Fri, 18 Dec 2026 08:28:08 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-91526e4e-06bf-4494-bbdb-02fe02f2a648
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 57
+RateLimit-Reset: 10
+X-Served-Region: eu
+Location: /v1/conversations/cnv_078fc758-210e-4792-88f0-b97d1a0882aa
+X-Data-Region: eu
+Content-Length: 235
+
+{"id":"cnv_078fc758-210e-4792-88f0-b97d1a0882aa","subject":"Paid message","status":"open","region":"eu","participants":["qa-972ca6a44d50","qa-a57459d5579d"],"messageCount":1,"unreadCount":0,"createdAt":"2026-12-18T08:28:08.601470532Z"}

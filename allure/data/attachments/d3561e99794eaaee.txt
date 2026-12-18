@@ -1,0 +1,29 @@
+#12 POST http://localhost:7070/v1/conversations/cnv_54920c83-036d-4a66-be6e-bf248c63b3e0/messages
+correlation: qa-1ec9ada4-4988-459d-bb59-ce4e1f7fa26a
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-1ec9ada4-4988-459d-bb59-ce4e1f7fa26a
+Content-Type: application/json
+
+--- request body ---
+{"body":"Calling you"}
+
+--- response: 201 in 5 ms ---
+Date: Fri, 18 Dec 2026 08:28:08 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-1ec9ada4-4988-459d-bb59-ce4e1f7fa26a
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 54
+RateLimit-Reset: 10
+X-Served-Region: us
+Content-Length: 202
+
+{"id":"msg_65d96bba-0ddb-46f4-a520-dedc11994d8e","conversationId":"cnv_54920c83-036d-4a66-be6e-bf248c63b3e0","sender":"qa-0ca821cd33ae","body":"Calling you","createdAt":"2026-12-18T08:28:08.832308504Z"}

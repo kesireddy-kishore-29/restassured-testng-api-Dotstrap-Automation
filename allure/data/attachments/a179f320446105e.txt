@@ -1,0 +1,26 @@
+#79 GET http://localhost:7070/v1/credits/ledger
+correlation: qa-bf4d8ba3-ec37-4922-af30-cc02a726cc8b
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-bf4d8ba3-ec37-4922-af30-cc02a726cc8b
+Content-Type: application/json
+
+--- response: 429 in 2 ms ---
+Date: Fri, 18 Dec 2026 08:28:20 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-bf4d8ba3-ec37-4922-af30-cc02a726cc8b
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 0
+RateLimit-Reset: 9
+Retry-After: 9
+Content-Length: 244
+
+{"type":"https://reference-service.example/problems/rate-limited","title":"Too many requests","status":429,"detail":"Slow down; retry after 9 second(s).","instance":"/v1/credits/ledger","correlationId":"qa-bf4d8ba3-ec37-4922-af30-cc02a726cc8b"}

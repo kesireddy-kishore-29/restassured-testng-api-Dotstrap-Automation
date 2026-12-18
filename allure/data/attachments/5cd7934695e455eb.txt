@@ -1,0 +1,26 @@
+#5 GET http://localhost:7070/v1/conversations
+correlation: qa-f0dd82bf-c03f-41fe-bb65-978c98306093
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-f0dd82bf-c03f-41fe-bb65-978c98306093
+Content-Type: application/json
+
+--- response: 200 in 22 ms ---
+Date: Fri, 18 Dec 2026 08:28:20 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-f0dd82bf-c03f-41fe-bb65-978c98306093
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 259
+
+{"items":[{"id":"cnv_ad60dde6-0b87-4ea8-88cb-8ca7662510d8","subject":"Contract check","status":"open","region":"eu","participants":["qa-9275c1a05d95","qa-9a9944a7187b"],"messageCount":1,"unreadCount":0,"createdAt":"2026-12-18T08:28:20.437669580Z"}],"total":1}

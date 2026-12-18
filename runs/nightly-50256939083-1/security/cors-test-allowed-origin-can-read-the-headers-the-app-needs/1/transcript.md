@@ -1,0 +1,45 @@
+# Transcript: An allowed origin can read the headers the app needs
+
+| | |
+|---|---|
+| Test | `com.qaautomation.tests.security.CorsTest#allowedOriginCanReadTheHeadersTheAppNeeds` |
+| Features | FEAT-CORS-01 |
+| Attempt | 1 |
+| Status | passed |
+| Calls | 1 |
+
+Secrets (tokens, passwords, credential headers) are masked as `****`.
+
+| # | Call | Status | ms | Correlation ID |
+|---|---|---|---|---|
+| 1 | `GET /health` | 200 | 416 | `qa-9543a400-887f-4da8-b93a-c0333cc11bf0` |
+
+## 1. GET /health
+
+```text
+#1 GET http://localhost:7070/health
+correlation: qa-9543a400-887f-4da8-b93a-c0333cc11bf0
+
+--- request headers ---
+Accept: application/json
+Origin: https://app.example.test
+X-Correlation-Id: qa-9543a400-887f-4da8-b93a-c0333cc11bf0
+Content-Type: application/json
+
+--- response: 200 in 416 ms ---
+Date: Fri, 18 Dec 2026 08:28:07 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-9543a400-887f-4da8-b93a-c0333cc11bf0
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+Access-Control-Allow-Origin: https://app.example.test
+Access-Control-Expose-Headers: Location, Retry-After, RateLimit-Limit, RateLimit-Remaining, RateLimit-Reset, Idempotent-Replayed, X-Correlation-Id, X-Served-Region, X-Data-Region
+Content-Length: 95
+
+{"status":"UP","version":"1.0.0","region":"eu","regions":["in","eu","us"],"faultsEnabled":true}
+```

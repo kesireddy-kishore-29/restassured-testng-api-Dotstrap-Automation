@@ -1,0 +1,26 @@
+#1 GET http://localhost:7070/v1/conversations/cnv_any/messages
+correlation: qa-5e1fa923-7157-4ba7-acbd-8b8784717545
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-5e1fa923-7157-4ba7-acbd-8b8784717545
+Content-Type: application/json
+
+--- response: 401 in 32 ms ---
+Date: Fri, 18 Dec 2026 08:28:18 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-5e1fa923-7157-4ba7-acbd-8b8784717545
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 600
+RateLimit-Remaining: 495
+RateLimit-Reset: 9
+WWW-Authenticate: Bearer
+Content-Length: 269
+
+{"type":"https://reference-service.example/problems/unauthenticated","title":"Authentication required","status":401,"detail":"Send Authorization: Bearer <token>.","instance":"/v1/conversations/cnv_any/messages","correlationId":"qa-5e1fa923-7157-4ba7-acbd-8b8784717545"}

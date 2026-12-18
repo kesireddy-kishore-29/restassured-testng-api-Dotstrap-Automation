@@ -1,0 +1,26 @@
+#6 GET http://localhost:7070/v1/accounts/qa-c225615ce45d
+correlation: qa-52d86b21-2380-4cc2-95b3-7bdd907015c3
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-52d86b21-2380-4cc2-95b3-7bdd907015c3
+Content-Type: application/json
+
+--- response: 200 in 8 ms ---
+Date: Fri, 18 Dec 2026 08:28:20 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-52d86b21-2380-4cc2-95b3-7bdd907015c3
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 74
+
+{"handle":"qa-c225615ce45d","displayName":"QA c225615ce45d","region":"us"}

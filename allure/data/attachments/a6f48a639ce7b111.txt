@@ -1,0 +1,26 @@
+#8 GET http://localhost:7070/v1/conversations/cnv_8fa55320-8290-4b2c-97b7-0edfec9f9a62/messages
+correlation: qa-bb7f957f-54e2-44cf-ab8c-d4d9f92f161a
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-bb7f957f-54e2-44cf-ab8c-d4d9f92f161a
+Content-Type: application/json
+
+--- response: 403 in 8 ms ---
+Date: Fri, 18 Dec 2026 08:28:00 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-bb7f957f-54e2-44cf-ab8c-d4d9f92f161a
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 294
+
+{"type":"https://reference-service.example/problems/forbidden","title":"Forbidden","status":403,"detail":"You are not a participant in this conversation.","instance":"/v1/conversations/cnv_8fa55320-8290-4b2c-97b7-0edfec9f9a62/messages","correlationId":"qa-bb7f957f-54e2-44cf-ab8c-d4d9f92f161a"}

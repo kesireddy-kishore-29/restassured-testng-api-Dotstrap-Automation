@@ -1,0 +1,28 @@
+#5 PATCH http://localhost:7070/v1/accounts/me
+correlation: qa-69c15f18-7ec3-44cd-bc99-53fd87d5dc47
+
+--- request headers ---
+Accept: application/json
+X-Fault: unavailable-once
+X-Fault-Key: 0738ee1f-b364-48e0-a024-f83d5e54c721
+X-Correlation-Id: qa-69c15f18-7ec3-44cd-bc99-53fd87d5dc47
+Content-Type: application/json
+
+--- request body ---
+{"displayName":"Probe"}
+
+--- response: 503 in 9 ms ---
+Date: Fri, 18 Dec 2026 08:28:17 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-69c15f18-7ec3-44cd-bc99-53fd87d5dc47
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+Retry-After: 1
+Content-Length: 259
+
+{"type":"https://reference-service.example/problems/fault-injected","title":"Service unavailable (injected)","status":503,"detail":"Injected outage; retry after 1 second.","instance":"/v1/accounts/me","correlationId":"qa-69c15f18-7ec3-44cd-bc99-53fd87d5dc47"}

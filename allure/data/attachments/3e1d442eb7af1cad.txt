@@ -1,0 +1,30 @@
+#5 POST http://localhost:7070/v1/credits/purchases
+correlation: qa-b603d00b-9173-4536-9f2b-fb417f4f1b58
+
+--- request headers ---
+Accept: application/json
+Idempotency-Key: qa-0e3549ae5fd14a159d472df2ab1f919d
+X-Correlation-Id: qa-b603d00b-9173-4536-9f2b-fb417f4f1b58
+Content-Type: text/plain; charset=ISO-8859-1
+
+--- request body ---
+plain=text
+
+--- response: 415 in 16 ms ---
+Date: Fri, 18 Dec 2026 08:28:20 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-b603d00b-9173-4536-9f2b-fb417f4f1b58
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 261
+
+{"type":"https://reference-service.example/problems/unsupported-media-type","title":"Unsupported media type","status":415,"detail":"Send the body as application/json.","instance":"/v1/credits/purchases","correlationId":"qa-b603d00b-9173-4536-9f2b-fb417f4f1b58"}

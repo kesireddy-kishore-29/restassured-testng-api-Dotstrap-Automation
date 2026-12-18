@@ -1,0 +1,26 @@
+#7 GET http://localhost:7070/v1/conversations/cnv_300d4333-5e29-404d-91d8-3e713e74b10f/messages
+correlation: qa-299f4bb2-1109-4e66-923a-b07becb098f6
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-299f4bb2-1109-4e66-923a-b07becb098f6
+Content-Type: application/json
+
+--- response: 200 in 21 ms ---
+Date: Fri, 18 Dec 2026 08:27:54 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-299f4bb2-1109-4e66-923a-b07becb098f6
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 432
+
+{"items":[{"id":"msg_bef12c19-f5c4-4988-8898-c264a5971080","conversationId":"cnv_300d4333-5e29-404d-91d8-3e713e74b10f","sender":"qa-3550efe973d6","body":"Free on Friday?","createdAt":"2026-12-18T08:27:54.839477893Z"},{"id":"msg_60a6d901-a57b-40ed-9227-d71172124f1f","conversationId":"cnv_300d4333-5e29-404d-91d8-3e713e74b10f","sender":"qa-6a5a827cd28a","body":"Friday works","createdAt":"2026-12-18T08:27:54.970060468Z"}],"total":2}

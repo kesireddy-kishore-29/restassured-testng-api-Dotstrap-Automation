@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="restassured-testng-api-Dotstrap-Automation — smoke &amp; functional" tests="28" time="0.530">
+  <testsuite name="Reference service / 01 Health / Health is UP" id="c4f39865-972f-4a79-bcb0-7e887c1dbb74" timestamp="2026-12-18T08:27:50.668Z" tests="3" failures="0" errors="0" time="0.052">
+    <testcase name="200 and UP" time="0.052" classname="ReferenceService01HealthHealthIsUp"/>
+    <testcase name="three regions" time="0.052" classname="ReferenceService01HealthHealthIsUp"/>
+    <testcase name="security headers" time="0.052" classname="ReferenceService01HealthHealthIsUp"/>
+  </testsuite>
+  <testsuite name="Reference service / 02 Accounts (FEAT-ACCT-01..03) / Create Ava (eu)" id="c607e723-1508-4915-ad36-953fbdb86ad8" timestamp="2026-12-18T08:27:50.668Z" tests="2" failures="0" errors="0" time="0.042">
+    <testcase name="201 Created with Location" time="0.042" classname="ReferenceService02AccountsFeatAcct0103CreateAvaEu"/>
+    <testcase name="served from the home region" time="0.042" classname="ReferenceService02AccountsFeatAcct0103CreateAvaEu"/>
+  </testsuite>
+  <testsuite name="Reference service / 02 Accounts (FEAT-ACCT-01..03) / Create Ben (us)" id="11142190-0d11-40e6-a9ba-7aa4630c10f5" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.050">
+    <testcase name="201 Created" time="0.050" classname="ReferenceService02AccountsFeatAcct0103CreateBenUs"/>
+  </testsuite>
+  <testsuite name="Reference service / 02 Accounts (FEAT-ACCT-01..03) / Token for Ava" id="807ee30b-daf0-43f3-bdc7-bda8bf161082" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.054">
+    <testcase name="200 with a Bearer token" time="0.054" classname="ReferenceService02AccountsFeatAcct0103TokenForAva"/>
+  </testsuite>
+  <testsuite name="Reference service / 02 Accounts (FEAT-ACCT-01..03) / Token for Ben" id="2c506335-5b8d-473b-aea2-7cd5cc87da84" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.019">
+    <testcase name="200" time="0.019" classname="ReferenceService02AccountsFeatAcct0103TokenForBen"/>
+  </testsuite>
+  <testsuite name="Reference service / 02 Accounts (FEAT-ACCT-01..03) / Ava reads herself" id="a4241bab-0d50-4923-a9a0-57a185de0a9e" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.037">
+    <testcase name="200 and her own handle" time="0.037" classname="ReferenceService02AccountsFeatAcct0103AvaReadsHerself"/>
+  </testsuite>
+  <testsuite name="Reference service / 02 Accounts (FEAT-ACCT-01..03) / Ava sees Ben's public profile" id="05f3fb5a-d8a3-46b8-a2a3-571f2ddf10f7" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.008">
+    <testcase name="no private fields" time="0.008" classname="ReferenceService02AccountsFeatAcct0103AvaSeesBensPublicProfile"/>
+  </testsuite>
+  <testsuite name="Reference service / 03 Conversations (FEAT-CONV-01..02, FEAT-REGION-02) / Ava starts a conversation with Ben" id="8e2d54b2-a3db-4052-a494-e32cd7901d6f" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.066">
+    <testcase name="201 and stored in the recipient region" time="0.066" classname="ReferenceService03ConversationsFeatConv0102FeatRegion02AvaStartsAConversationWithBen"/>
+  </testsuite>
+  <testsuite name="Reference service / 03 Conversations (FEAT-CONV-01..02, FEAT-REGION-02) / Ben replies" id="a13e3382-963c-40b7-b4cf-87defd941eb4" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.011">
+    <testcase name="201" time="0.011" classname="ReferenceService03ConversationsFeatConv0102FeatRegion02BenReplies"/>
+  </testsuite>
+  <testsuite name="Reference service / 03 Conversations (FEAT-CONV-01..02, FEAT-REGION-02) / Ava closes it" id="75974332-ea24-4f94-b50b-19e7f2b8ac33" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.008">
+    <testcase name="closed" time="0.008" classname="ReferenceService03ConversationsFeatConv0102FeatRegion02AvaClosesIt"/>
+  </testsuite>
+  <testsuite name="Reference service / 03 Conversations (FEAT-CONV-01..02, FEAT-REGION-02) / Ben cannot write to a closed conversation" id="bc4db95a-2f7c-4c3a-a206-87dcb0ab587f" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.015">
+    <testcase name="409 conversation-closed as problem+json" time="0.015" classname="ReferenceService03ConversationsFeatConv0102FeatRegion02BenCannotWriteToAClosedConversation"/>
+  </testsuite>
+  <testsuite name="Reference service / 04 Credits and idempotency (FEAT-IDEMP-01..03) / Purchase without a key is refused" id="ee20b477-803a-488b-b2c5-f7fa48955922" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.008">
+    <testcase name="400 idempotency-key-required as problem+json" time="0.008" classname="ReferenceService04CreditsAndIdempotencyFeatIdemp0103PurchaseWithoutAKeyIsRefused"/>
+  </testsuite>
+  <testsuite name="Reference service / 04 Credits and idempotency (FEAT-IDEMP-01..03) / Purchase pack-10" id="587515a1-37e5-4d34-95f5-988df7acca0a" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.010">
+    <testcase name="201 Created" time="0.010" classname="ReferenceService04CreditsAndIdempotencyFeatIdemp0103PurchasePack10"/>
+  </testsuite>
+  <testsuite name="Reference service / 04 Credits and idempotency (FEAT-IDEMP-01..03) / Replay with the same key" id="f55ffe53-2d3e-4bae-83f0-eb23b62d142d" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.005">
+    <testcase name="200 replay of the same purchase" time="0.005" classname="ReferenceService04CreditsAndIdempotencyFeatIdemp0103ReplayWithTheSameKey"/>
+  </testsuite>
+  <testsuite name="Reference service / 04 Credits and idempotency (FEAT-IDEMP-01..03) / Same key, different pack" id="f30f1292-781d-488f-bc45-b4bcf6bf587e" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.005">
+    <testcase name="409 idempotency-key-reused as problem+json" time="0.005" classname="ReferenceService04CreditsAndIdempotencyFeatIdemp0103SameKeyDifferentPack"/>
+  </testsuite>
+  <testsuite name="Reference service / 04 Credits and idempotency (FEAT-IDEMP-01..03) / Balance counts the purchase once" id="72ef11af-d5e8-4961-84d3-2822305c9436" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.005">
+    <testcase name="5 free - 1 spent + 10 bought = 14" time="0.005" classname="ReferenceService04CreditsAndIdempotencyFeatIdemp0103BalanceCountsThePurchaseOnce"/>
+  </testsuite>
+  <testsuite name="Reference service / 05 Negative (FEAT-AUTHZ-01, FEAT-ERR-01) / No token" id="cd3119f0-ba35-480f-b25b-87d1f924c446" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.003">
+    <testcase name="401 unauthenticated as problem+json" time="0.003" classname="ReferenceService05NegativeFeatAuthz01FeatErr01NoToken"/>
+  </testsuite>
+  <testsuite name="Reference service / 05 Negative (FEAT-AUTHZ-01, FEAT-ERR-01) / Invalid account is a 422" id="31157101-159d-4b6d-931e-10846b61556b" timestamp="2026-12-18T08:27:50.668Z" tests="2" failures="0" errors="0" time="0.011">
+    <testcase name="422 validation-failed as problem+json" time="0.011" classname="ReferenceService05NegativeFeatAuthz01FeatErr01InvalidAccountIsA422"/>
+    <testcase name="names every bad field" time="0.011" classname="ReferenceService05NegativeFeatAuthz01FeatErr01InvalidAccountIsA422"/>
+  </testsuite>
+  <testsuite name="Reference service / 05 Negative (FEAT-AUTHZ-01, FEAT-ERR-01) / Admin endpoint is forbidden" id="53667cf4-9b4e-42c7-89ea-b432429a4726" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.005">
+    <testcase name="403 forbidden as problem+json" time="0.005" classname="ReferenceService05NegativeFeatAuthz01FeatErr01AdminEndpointIsForbidden"/>
+  </testsuite>
+  <testsuite name="Reference service / 06 Cleanup (verified) / Delete Ava" id="d6ed905f-e8b0-4c04-82a0-1934d9e1792e" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.007">
+    <testcase name="204" time="0.007" classname="ReferenceService06CleanupVerifiedDeleteAva"/>
+  </testsuite>
+  <testsuite name="Reference service / 06 Cleanup (verified) / Delete Ben" id="d11aec46-6a46-452b-b005-13fa87add609" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.003">
+    <testcase name="204" time="0.003" classname="ReferenceService06CleanupVerifiedDeleteBen"/>
+  </testsuite>
+  <testsuite name="Reference service / 06 Cleanup (verified) / Ava can no longer sign in" id="bb2f2117-58f7-4d45-a2e7-9d6766fc5a20" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.003">
+    <testcase name="401: the account is really gone" time="0.003" classname="ReferenceService06CleanupVerifiedAvaCanNoLongerSignIn"/>
+  </testsuite>
+  <testsuite name="Restful-Booker (public, needs internet) / Auth token" id="a0f6e88b-0e1a-4093-b18c-be8d12e64b91" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.078">
+    <testcase name="token issued (FEAT-AUTH-01)" time="0.078" classname="RestfulBookerPublicNeedsInternetAuthToken"/>
+  </testsuite>
+  <testsuite name="Restful-Booker (public, needs internet) / Create booking" id="769b568b-3f6a-4fc6-89d7-183bb3172911" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.005">
+    <testcase name="created (FEAT-BOOK-01)" time="0.005" classname="RestfulBookerPublicNeedsInternetCreateBooking"/>
+  </testsuite>
+  <testsuite name="Restful-Booker (public, needs internet) / Read booking" id="a987d313-19d1-46c7-a1ae-3abccf0684fc" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.005">
+    <testcase name="reads back (FEAT-BOOK-02)" time="0.005" classname="RestfulBookerPublicNeedsInternetReadBooking"/>
+  </testsuite>
+  <testsuite name="Restful-Booker (public, needs internet) / Update without token is refused" id="37e7bdf4-0186-4168-85fe-9a1e86f92943" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.005">
+    <testcase name="403 (FEAT-AUTH-02)" time="0.005" classname="RestfulBookerPublicNeedsInternetUpdateWithoutTokenIsRefused"/>
+  </testsuite>
+  <testsuite name="Restful-Booker (public, needs internet) / Delete booking" id="1395d7e0-01d5-4ef3-a1d2-2dc7fffbdacf" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.005">
+    <testcase name="deleted (FEAT-BOOK-04)" time="0.005" classname="RestfulBookerPublicNeedsInternetDeleteBooking"/>
+  </testsuite>
+  <testsuite name="Restful-Booker (public, needs internet) / Deleted booking is gone" id="8fab5b07-2881-4b5a-8feb-6a498e01a574" timestamp="2026-12-18T08:27:50.668Z" tests="1" failures="0" errors="0" time="0.005">
+    <testcase name="404 after delete" time="0.005" classname="RestfulBookerPublicNeedsInternetDeletedBookingIsGone"/>
+  </testsuite>
+</testsuites>

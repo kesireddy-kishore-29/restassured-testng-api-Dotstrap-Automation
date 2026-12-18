@@ -1,0 +1,25 @@
+#5 GET http://localhost:7070/v1/admin/stats
+correlation: qa-1ea7adf2-8fb5-472a-be56-d9d6c6a2cfb6
+
+--- request headers ---
+Accept: application/json
+X-Fault: unavailable-once
+X-Fault-Key: 26b037d4-35d7-41e1-bd04-fa76167d28e7
+X-Correlation-Id: qa-1ea7adf2-8fb5-472a-be56-d9d6c6a2cfb6
+Content-Type: application/json
+
+--- response: 503 in 7 ms ---
+Date: Fri, 18 Dec 2026 08:28:20 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-1ea7adf2-8fb5-472a-be56-d9d6c6a2cfb6
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+Retry-After: 1
+Content-Length: 259
+
+{"type":"https://reference-service.example/problems/fault-injected","title":"Service unavailable (injected)","status":503,"detail":"Injected outage; retry after 1 second.","instance":"/v1/admin/stats","correlationId":"qa-1ea7adf2-8fb5-472a-be56-d9d6c6a2cfb6"}

@@ -1,0 +1,34 @@
+[ {
+  "sequence" : 1,
+  "startedAt" : "2026-12-17T08:35:58.800626981Z",
+  "durationMs" : 24,
+  "method" : "POST",
+  "pathTemplate" : "/v1/conversations/{id}/read",
+  "url" : "http://localhost:7070/v1/conversations/cnv_any/read",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "X-Correlation-Id" : "qa-8edc7354-ccf5-4e5e-812a-0de966c66d4f",
+    "Content-Type" : "application/json"
+  },
+  "status" : 401,
+  "responseHeaders" : {
+    "Date" : "Thu, 17 Dec 2026 08:35:58 GMT",
+    "Content-Type" : "application/problem+json",
+    "X-Correlation-Id" : "qa-8edc7354-ccf5-4e5e-812a-0de966c66d4f",
+    "X-Content-Type-Options" : "nosniff",
+    "X-Frame-Options" : "DENY",
+    "Content-Security-Policy" : "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy" : "no-referrer",
+    "Strict-Transport-Security" : "max-age=31536000; includeSubDomains",
+    "Cache-Control" : "no-store",
+    "Vary" : "Origin",
+    "RateLimit-Limit" : "600",
+    "RateLimit-Remaining" : "477",
+    "RateLimit-Reset" : "8",
+    "WWW-Authenticate" : "Bearer",
+    "Content-Length" : "265"
+  },
+  "responseBody" : "{\"type\":\"https://reference-service.example/problems/unauthenticated\",\"title\":\"Authentication required\",\"status\":401,\"detail\":\"Send Authorization: Bearer <token>.\",\"instance\":\"/v1/conversations/cnv_any/read\",\"correlationId\":\"qa-8edc7354-ccf5-4e5e-812a-0de966c66d4f\"}",
+  "correlationId" : "qa-8edc7354-ccf5-4e5e-812a-0de966c66d4f",
+  "contractViolations" : [ ]
+} ]

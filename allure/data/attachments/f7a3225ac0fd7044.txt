@@ -1,0 +1,31 @@
+#8 POST http://localhost:7070/v1/conversations
+correlation: qa-772d5500-e522-4254-811a-c4f3f13d7eea
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-772d5500-e522-4254-811a-c4f3f13d7eea
+Content-Type: application/json
+
+--- request body ---
+{"recipientHandle":"qa-a22e950649a8","subject":"OpenAPI journey","message":"Hi"}
+
+--- response: 201 in 10 ms ---
+Date: Fri, 18 Dec 2026 08:28:20 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-772d5500-e522-4254-811a-c4f3f13d7eea
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 56
+RateLimit-Reset: 10
+X-Served-Region: eu
+Location: /v1/conversations/cnv_42823499-4929-4bb3-a35f-fb9e35854fa1
+X-Data-Region: us
+Content-Length: 238
+
+{"id":"cnv_42823499-4929-4bb3-a35f-fb9e35854fa1","subject":"OpenAPI journey","status":"open","region":"us","participants":["qa-19227a7771b4","qa-a22e950649a8"],"messageCount":1,"unreadCount":0,"createdAt":"2026-12-18T08:28:20.574651627Z"}

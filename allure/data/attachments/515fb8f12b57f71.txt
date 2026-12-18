@@ -1,0 +1,29 @@
+#10 POST http://localhost:7070/v1/conversations/cnv_ded31247-2637-4b4e-be01-9e2860f91528/messages
+correlation: qa-2cd9d5f2-1638-4297-a55e-e666a54924ad
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-2cd9d5f2-1638-4297-a55e-e666a54924ad
+Content-Type: application/json
+
+--- request body ---
+{"body":"6"}
+
+--- response: 402 in 15 ms ---
+Date: Fri, 18 Dec 2026 08:28:00 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-2cd9d5f2-1638-4297-a55e-e666a54924ad
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 53
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 320
+
+{"type":"https://reference-service.example/problems/insufficient-credits","title":"Insufficient credits","status":402,"detail":"Sending a message costs 1 credit; the balance is 0.","instance":"/v1/conversations/cnv_ded31247-2637-4b4e-be01-9e2860f91528/messages","correlationId":"qa-2cd9d5f2-1638-4297-a55e-e666a54924ad"}

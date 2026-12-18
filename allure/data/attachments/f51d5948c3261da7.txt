@@ -1,0 +1,27 @@
+#5 GET http://localhost:7070/v1/conversations/cnv_1eda932a-d019-47f7-8677-e4d37528219d
+correlation: qa-706c6249-e9cf-4f8a-a542-3315a3442186
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-706c6249-e9cf-4f8a-a542-3315a3442186
+Content-Type: application/json
+
+--- response: 200 in 31 ms ---
+Date: Fri, 18 Dec 2026 08:28:08 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-706c6249-e9cf-4f8a-a542-3315a3442186
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: in
+X-Data-Region: eu
+Content-Length: 237
+
+{"id":"cnv_1eda932a-d019-47f7-8677-e4d37528219d","subject":"Across regions","status":"open","region":"eu","participants":["qa-22fe590b853a","qa-44dbe00a6c5b"],"messageCount":1,"unreadCount":0,"createdAt":"2026-12-18T08:28:08.140972413Z"}

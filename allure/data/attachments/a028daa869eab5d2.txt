@@ -1,0 +1,26 @@
+#82 GET http://localhost:7070/v1/accounts/me
+correlation: qa-32dbe554-5ee0-4d7b-8c23-c2c407ca513f
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-32dbe554-5ee0-4d7b-8c23-c2c407ca513f
+Content-Type: application/json
+
+--- response: 429 in 4 ms ---
+Date: Fri, 18 Dec 2026 08:28:21 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-32dbe554-5ee0-4d7b-8c23-c2c407ca513f
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 0
+RateLimit-Reset: 8
+Retry-After: 8
+Content-Length: 241
+
+{"type":"https://reference-service.example/problems/rate-limited","title":"Too many requests","status":429,"detail":"Slow down; retry after 8 second(s).","instance":"/v1/accounts/me","correlationId":"qa-32dbe554-5ee0-4d7b-8c23-c2c407ca513f"}

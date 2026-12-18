@@ -1,0 +1,28 @@
+#5 POST http://localhost:7070/v1/auth/token
+correlation: qa-88d3271d-ec44-4a79-a076-a56dfba07211
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-88d3271d-ec44-4a79-a076-a56dfba07211
+Content-Type: application/json
+
+--- request body ---
+{"handle":"qa-4988f7372113","password":"****","ttlSeconds":0}
+
+--- response: 422 in 72 ms ---
+Date: Fri, 18 Dec 2026 08:28:17 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-88d3271d-ec44-4a79-a076-a56dfba07211
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 600
+RateLimit-Remaining: 549
+RateLimit-Reset: 10
+Content-Length: 294
+
+{"type":"https://reference-service.example/problems/validation-failed","title":"Validation failed","status":422,"detail":"One or more fields are invalid.","instance":"/v1/auth/token","correlationId":"qa-88d3271d-ec44-4a79-a076-a56dfba07211","errors":[{"field":"ttlSeconds","message":"1-3600"}]}

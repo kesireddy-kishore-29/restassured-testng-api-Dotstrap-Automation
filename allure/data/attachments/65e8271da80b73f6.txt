@@ -1,0 +1,29 @@
+#5 PATCH http://localhost:7070/v1/accounts/me
+correlation: qa-eda65635-f529-415c-ac9f-5aba0013518d
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-eda65635-f529-415c-ac9f-5aba0013518d
+Content-Type: application/json
+
+--- request body ---
+{"broken": 
+
+--- response: 400 in 22 ms ---
+Date: Fri, 18 Dec 2026 08:28:18 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-eda65635-f529-415c-ac9f-5aba0013518d
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 256
+
+{"type":"https://reference-service.example/problems/malformed-json","title":"Malformed JSON body","status":400,"detail":"The body is not valid JSON for this operation.","instance":"/v1/accounts/me","correlationId":"qa-eda65635-f529-415c-ac9f-5aba0013518d"}

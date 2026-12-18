@@ -1,0 +1,127 @@
+[ {
+  "operation" : "DELETE /v1/accounts/me",
+  "count" : 152,
+  "p50" : 11,
+  "p95" : 36,
+  "max" : 421
+}, {
+  "operation" : "GET /health",
+  "count" : 6,
+  "p50" : 13,
+  "p95" : 416,
+  "max" : 416
+}, {
+  "operation" : "GET /openapi.yaml",
+  "count" : 1,
+  "p50" : 22,
+  "p95" : 22,
+  "max" : 22
+}, {
+  "operation" : "GET /v1/accounts/me",
+  "count" : 181,
+  "p50" : 8,
+  "p95" : 27,
+  "max" : 425
+}, {
+  "operation" : "GET /v1/accounts/{handle}",
+  "count" : 10,
+  "p50" : 10,
+  "p95" : 423,
+  "max" : 423
+}, {
+  "operation" : "GET /v1/admin/stats",
+  "count" : 6,
+  "p50" : 7,
+  "p95" : 76,
+  "max" : 76
+}, {
+  "operation" : "GET /v1/conversations",
+  "count" : 7,
+  "p50" : 6,
+  "p95" : 22,
+  "max" : 22
+}, {
+  "operation" : "GET /v1/conversations/{id}",
+  "count" : 16,
+  "p50" : 11,
+  "p95" : 31,
+  "max" : 31
+}, {
+  "operation" : "GET /v1/conversations/{id}/messages",
+  "count" : 14,
+  "p50" : 8,
+  "p95" : 33,
+  "max" : 33
+}, {
+  "operation" : "GET /v1/credits/balance",
+  "count" : 16,
+  "p50" : 6,
+  "p95" : 25,
+  "max" : 25
+}, {
+  "operation" : "GET /v1/credits/ledger",
+  "count" : 10,
+  "p50" : 9,
+  "p95" : 33,
+  "max" : 33
+}, {
+  "operation" : "OPTIONS /v1/accounts/me",
+  "count" : 1,
+  "p50" : 42,
+  "p95" : 42,
+  "max" : 42
+}, {
+  "operation" : "OPTIONS /v1/credits/purchases",
+  "count" : 1,
+  "p50" : 418,
+  "p95" : 418,
+  "max" : 418
+}, {
+  "operation" : "PATCH /v1/accounts/me",
+  "count" : 8,
+  "p50" : 11,
+  "p95" : 388,
+  "max" : 388
+}, {
+  "operation" : "POST /v1/accounts",
+  "count" : 163,
+  "p50" : 31,
+  "p95" : 463,
+  "max" : 487
+}, {
+  "operation" : "POST /v1/auth/token",
+  "count" : 323,
+  "p50" : 18,
+  "p95" : 65,
+  "max" : 83
+}, {
+  "operation" : "POST /v1/conversations",
+  "count" : 61,
+  "p50" : 15,
+  "p95" : 65,
+  "max" : 79
+}, {
+  "operation" : "POST /v1/conversations/{id}/close",
+  "count" : 9,
+  "p50" : 6,
+  "p95" : 41,
+  "max" : 41
+}, {
+  "operation" : "POST /v1/conversations/{id}/messages",
+  "count" : 28,
+  "p50" : 15,
+  "p95" : 52,
+  "max" : 54
+}, {
+  "operation" : "POST /v1/conversations/{id}/read",
+  "count" : 9,
+  "p50" : 14,
+  "p95" : 32,
+  "max" : 32
+}, {
+  "operation" : "POST /v1/credits/purchases",
+  "count" : 36,
+  "p50" : 17,
+  "p95" : 56,
+  "max" : 56
+} ]

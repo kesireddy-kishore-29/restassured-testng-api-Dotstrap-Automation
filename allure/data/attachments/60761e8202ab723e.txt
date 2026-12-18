@@ -1,0 +1,30 @@
+#80 POST http://localhost:7070/v1/credits/purchases
+correlation: qa-16af7dfb-aa4c-435c-9f7c-4b1333b273a9
+
+--- request headers ---
+Accept: application/json
+Idempotency-Key: qa-46dfd35cc6e94d72a9f5ed9d25991adb
+X-Correlation-Id: qa-16af7dfb-aa4c-435c-9f7c-4b1333b273a9
+Content-Type: application/json
+
+--- request body ---
+{"packId":"pack-10"}
+
+--- response: 429 in 2 ms ---
+Date: Fri, 18 Dec 2026 08:28:20 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-16af7dfb-aa4c-435c-9f7c-4b1333b273a9
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 0
+RateLimit-Reset: 9
+Retry-After: 9
+Content-Length: 247
+
+{"type":"https://reference-service.example/problems/rate-limited","title":"Too many requests","status":429,"detail":"Slow down; retry after 9 second(s).","instance":"/v1/credits/purchases","correlationId":"qa-16af7dfb-aa4c-435c-9f7c-4b1333b273a9"}

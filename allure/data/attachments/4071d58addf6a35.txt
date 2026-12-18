@@ -1,0 +1,26 @@
+#7 GET http://localhost:7070/v1/conversations
+correlation: qa-8d70b521-fb9d-4fe8-85a2-1ac589617ff9
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-8d70b521-fb9d-4fe8-85a2-1ac589617ff9
+Content-Type: application/json
+
+--- response: 200 in 6 ms ---
+Date: Fri, 18 Dec 2026 08:28:08 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-8d70b521-fb9d-4fe8-85a2-1ac589617ff9
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 59
+RateLimit-Reset: 10
+X-Served-Region: us
+Content-Length: 260
+
+{"items":[{"id":"cnv_54920c83-036d-4a66-be6e-bf248c63b3e0","subject":"Project kickoff","status":"open","region":"us","participants":["qa-ad43cae9ddd0","qa-0ca821cd33ae"],"messageCount":1,"unreadCount":1,"createdAt":"2026-12-18T08:28:08.675783980Z"}],"total":1}
