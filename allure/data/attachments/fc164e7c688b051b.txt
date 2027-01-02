@@ -1,0 +1,12 @@
+#4 GET http://localhost:7070/v1/accounts/me
+correlation: qa-6bf6fce5-33c2-403f-b0f2-26ba4d5a1ee0
+
+--- request headers ---
+Accept: application/json
+X-Fault: latency=4000
+X-Fault-Key: 33e866b9-8c95-455f-87f1-db9aa1280941
+X-Correlation-Id: qa-6bf6fce5-33c2-403f-b0f2-26ba4d5a1ee0
+Content-Type: application/json
+
+--- response: none in 805 ms ---
+error: SocketTimeoutException: Read timed out

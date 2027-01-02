@@ -1,0 +1,31 @@
+#4 POST http://localhost:7070/v1/conversations
+correlation: qa-6972b1e0-ee89-4d7f-9533-db6819316303
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-6972b1e0-ee89-4d7f-9533-db6819316303
+Content-Type: application/json
+
+--- request body ---
+{"recipientHandle":"qa-7ffb9f22d679","subject":"Lunch?","message":"Free on Friday?"}
+
+--- response: 201 in 46 ms ---
+Date: Sat, 02 Jan 2027 09:19:31 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-6972b1e0-ee89-4d7f-9533-db6819316303
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 59
+RateLimit-Reset: 10
+X-Served-Region: eu
+Location: /v1/conversations/cnv_ebad9674-6970-4052-8b9e-5b1a950d93e9
+X-Data-Region: eu
+Content-Length: 229
+
+{"id":"cnv_ebad9674-6970-4052-8b9e-5b1a950d93e9","subject":"Lunch?","status":"open","region":"eu","participants":["qa-e85a3359809a","qa-7ffb9f22d679"],"messageCount":1,"unreadCount":0,"createdAt":"2027-01-02T09:19:31.273661921Z"}

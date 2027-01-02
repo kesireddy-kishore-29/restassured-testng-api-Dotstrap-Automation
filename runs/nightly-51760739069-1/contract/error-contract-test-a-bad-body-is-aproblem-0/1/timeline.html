@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeline</title>
+<style>
+:root{--bg:#fff;--fg:#1d2433;--muted:#5b6475;--line:#e3e7ef;--ok:#1f8f5f;--warn:#b7791f;--bad:#c53030}
+@media (prefers-color-scheme:dark){:root{--bg:#121722;--fg:#e6e9f0;--muted:#9aa3b5;--line:#273044}}
+body{margin:0;padding:24px 16px;background:var(--bg);color:var(--fg);
+  font:14px/1.5 system-ui,sans-serif}
+h1{font-size:18px;margin:0 0 4px} p{color:var(--muted);margin:0 0 16px}
+table{width:100%;border-collapse:collapse}
+td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.n,.ms{color:var(--muted);white-space:nowrap} .s{font-weight:600}
+.s.ok{color:var(--ok)} .s.warn{color:var(--warn)} .s.bad{color:var(--bad)}
+.bar{position:relative;width:45%;min-width:160px}
+.bar span{position:absolute;top:8px;height:10px;border-radius:3px}
+.bar span.ok{background:var(--ok)} .bar span.warn{background:var(--warn)}
+.bar span.bad{background:var(--bad)}
+code{font-size:13px}
+</style></head><body>
+<h1>Every operation with a body answers bad JSON 400, not JSON 415, invalid 422 [POST /v1/auth/token, 400]</h1>
+<p>com.qaautomation.tests.contract.ErrorContractTest#aBadBodyIsAProblem[0] · passed · 10 call(s) over 3093 ms</p>
+<table><tr><td class="n">1</td><td class="call"><code>POST /v1/accounts</code></td><td class="s ok">201</td><td class="ms">576 ms</td><td class="bar"><span class="ok" style="left:25.19%;width:18.62%" title="+779 ms"></span></td></tr>
+<tr><td class="n">2</td><td class="call"><code>POST /v1/accounts</code></td><td class="s ok">201</td><td class="ms">73 ms</td><td class="bar"><span class="ok" style="left:52.25%;width:2.36%" title="+1616 ms"></span></td></tr>
+<tr><td class="n">3</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s ok">200</td><td class="ms">82 ms</td><td class="bar"><span class="ok" style="left:56.35%;width:2.65%" title="+1743 ms"></span></td></tr>
+<tr><td class="n">4</td><td class="call"><code>POST /v1/conversations</code></td><td class="s ok">201</td><td class="ms">60 ms</td><td class="bar"><span class="ok" style="left:60.91%;width:1.94%" title="+1884 ms"></span></td></tr>
+<tr><td class="n">5</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s warn">400</td><td class="ms">25 ms</td><td class="bar"><span class="warn" style="left:64.79%;width:0.81%" title="+2004 ms"></span></td></tr>
+<tr><td class="n">6</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s ok">200</td><td class="ms">63 ms</td><td class="bar"><span class="ok" style="left:91.34%;width:2.04%" title="+2825 ms"></span></td></tr>
+<tr><td class="n">7</td><td class="call"><code>DELETE /v1/accounts/me</code></td><td class="s ok">204</td><td class="ms">34 ms</td><td class="bar"><span class="ok" style="left:93.99%;width:1.10%" title="+2907 ms"></span></td></tr>
+<tr><td class="n">8</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s warn">401</td><td class="ms">21 ms</td><td class="bar"><span class="warn" style="left:95.80%;width:0.68%" title="+2963 ms"></span></td></tr>
+<tr><td class="n">9</td><td class="call"><code>DELETE /v1/accounts/me</code></td><td class="s ok">204</td><td class="ms">27 ms</td><td class="bar"><span class="ok" style="left:96.96%;width:0.87%" title="+2999 ms"></span></td></tr>
+<tr><td class="n">10</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s warn">401</td><td class="ms">45 ms</td><td class="bar"><span class="warn" style="left:98.55%;width:1.45%" title="+3048 ms"></span></td></tr>
+</table>
+</body></html>

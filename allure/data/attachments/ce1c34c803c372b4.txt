@@ -1,0 +1,26 @@
+#7 POST http://localhost:7070/v1/conversations/cnv_907efd46-05a6-49c6-84df-aed1ff4ea8bb/close
+correlation: qa-5c0dbd06-9a9a-4cd4-b069-7acb102e4790
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-5c0dbd06-9a9a-4cd4-b069-7acb102e4790
+Content-Type: application/json
+
+--- response: 403 in 24 ms ---
+Date: Sat, 02 Jan 2027 09:20:00 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-5c0dbd06-9a9a-4cd4-b069-7acb102e4790
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 59
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 291
+
+{"type":"https://reference-service.example/problems/forbidden","title":"Forbidden","status":403,"detail":"You are not a participant in this conversation.","instance":"/v1/conversations/cnv_907efd46-05a6-49c6-84df-aed1ff4ea8bb/close","correlationId":"qa-5c0dbd06-9a9a-4cd4-b069-7acb102e4790"}

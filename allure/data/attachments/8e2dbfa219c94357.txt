@@ -1,0 +1,29 @@
+#5 POST http://localhost:7070/v1/credits/purchases
+correlation: qa-628d3f61-57e7-40c9-afe3-e97d49996125
+
+--- request headers ---
+Accept: application/json
+X-Fault-Key: 22521e34-5df4-409f-a62d-23d37a34f239
+X-Fault: unavailable-once
+Idempotency-Key: qa-8101532340da4c80b58cafb569b81af6
+X-Correlation-Id: qa-628d3f61-57e7-40c9-afe3-e97d49996125
+Content-Type: application/json
+
+--- request body ---
+{"packId":"pack-10"}
+
+--- response: 503 in 7 ms ---
+Date: Sat, 02 Jan 2027 09:20:01 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-628d3f61-57e7-40c9-afe3-e97d49996125
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+Retry-After: 1
+Content-Length: 265
+
+{"type":"https://reference-service.example/problems/fault-injected","title":"Service unavailable (injected)","status":503,"detail":"Injected outage; retry after 1 second.","instance":"/v1/credits/purchases","correlationId":"qa-628d3f61-57e7-40c9-afe3-e97d49996125"}

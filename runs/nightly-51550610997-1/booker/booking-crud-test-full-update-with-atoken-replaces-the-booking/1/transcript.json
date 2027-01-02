@@ -1,0 +1,117 @@
+[ {
+  "sequence" : 1,
+  "startedAt" : "2026-12-24T08:59:17.094417298Z",
+  "durationMs" : 228,
+  "method" : "POST",
+  "pathTemplate" : "/booking",
+  "url" : "https://restful-booker.herokuapp.com/booking",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "X-Correlation-Id" : "qa-fa4a1d05-6d9d-45ea-90be-52152939fb6b",
+    "Content-Type" : "application/json"
+  },
+  "requestBody" : "{\"firstname\":\"QA\",\"lastname\":\"Guest-cf3d648c\",\"totalprice\":120,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2027-01-23\",\"checkout\":\"2027-01-26\"},\"additionalneeds\":\"Breakfast\"}",
+  "status" : 200,
+  "responseHeaders" : {
+    "Content-Length" : "205",
+    "Content-Type" : "application/json; charset=utf-8",
+    "Date" : "Thu, 24 Dec 2026 08:59:17 GMT",
+    "Etag" : "W/\"cd-A+rgUx0QVB5vGxiXKARgkxPEjkk\"",
+    "Nel" : "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+    "Report-To" : "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=XkTLynkg7M12LBEkzAx0pDWMdIBHDDVEB4K4%2BX1IZD0%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1798102757\"}],\"max_age\":3600}",
+    "Reporting-Endpoints" : "heroku-nel=\"https://nel.heroku.com/reports?s=XkTLynkg7M12LBEkzAx0pDWMdIBHDDVEB4K4%2BX1IZD0%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1798102757\"",
+    "Server" : "Heroku",
+    "Via" : "1.1 heroku-router",
+    "X-Powered-By" : "Express"
+  },
+  "responseBody" : "{\"bookingid\":4435,\"booking\":{\"firstname\":\"QA\",\"lastname\":\"Guest-cf3d648c\",\"totalprice\":120,\"depositpaid\":true,\"bookingdates\":{\"checkin\":\"2027-01-23\",\"checkout\":\"2027-01-26\"},\"additionalneeds\":\"Breakfast\"}}",
+  "correlationId" : "qa-fa4a1d05-6d9d-45ea-90be-52152939fb6b",
+  "contractViolations" : [ ]
+}, {
+  "sequence" : 2,
+  "startedAt" : "2026-12-24T08:59:17.327431331Z",
+  "durationMs" : 228,
+  "method" : "PUT",
+  "pathTemplate" : "/booking/{id}",
+  "url" : "https://restful-booker.herokuapp.com/booking/4435",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "Cookie" : "****",
+    "X-Correlation-Id" : "qa-d4dc4ebc-62e4-4ed6-a3f6-00b9d2e943a4",
+    "Content-Type" : "application/json"
+  },
+  "requestBody" : "{\"firstname\":\"Grace\",\"lastname\":\"Guest-30423d20\",\"totalprice\":99,\"depositpaid\":false,\"bookingdates\":{\"checkin\":\"2027-01-23\",\"checkout\":\"2027-01-26\"},\"additionalneeds\":\"Breakfast\"}",
+  "status" : 200,
+  "responseHeaders" : {
+    "Content-Length" : "179",
+    "Content-Type" : "application/json; charset=utf-8",
+    "Date" : "Thu, 24 Dec 2026 08:59:17 GMT",
+    "Etag" : "W/\"b3-n341c6Rs8OM6jhMEU2wAIg1S+O0\"",
+    "Nel" : "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+    "Report-To" : "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=XkTLynkg7M12LBEkzAx0pDWMdIBHDDVEB4K4%2BX1IZD0%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1798102757\"}],\"max_age\":3600}",
+    "Reporting-Endpoints" : "heroku-nel=\"https://nel.heroku.com/reports?s=XkTLynkg7M12LBEkzAx0pDWMdIBHDDVEB4K4%2BX1IZD0%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1798102757\"",
+    "Server" : "Heroku",
+    "Via" : "1.1 heroku-router",
+    "X-Powered-By" : "Express"
+  },
+  "responseBody" : "{\"firstname\":\"Grace\",\"lastname\":\"Guest-30423d20\",\"totalprice\":99,\"depositpaid\":false,\"bookingdates\":{\"checkin\":\"2027-01-23\",\"checkout\":\"2027-01-26\"},\"additionalneeds\":\"Breakfast\"}",
+  "correlationId" : "qa-d4dc4ebc-62e4-4ed6-a3f6-00b9d2e943a4",
+  "contractViolations" : [ ]
+}, {
+  "sequence" : 3,
+  "startedAt" : "2026-12-24T08:59:17.561625106Z",
+  "durationMs" : 219,
+  "method" : "DELETE",
+  "pathTemplate" : "/booking/{id}",
+  "url" : "https://restful-booker.herokuapp.com/booking/4435",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "Cookie" : "****",
+    "X-Correlation-Id" : "qa-a018e944-c9e5-4ca3-a29f-7bcf77742b37",
+    "Content-Type" : "application/json"
+  },
+  "status" : 201,
+  "responseHeaders" : {
+    "Content-Length" : "7",
+    "Content-Type" : "text/plain; charset=utf-8",
+    "Date" : "Thu, 24 Dec 2026 08:59:17 GMT",
+    "Etag" : "W/\"7-rM9AyJuqT6iOan/xHh+AW+7K/T8\"",
+    "Nel" : "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+    "Report-To" : "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=XkTLynkg7M12LBEkzAx0pDWMdIBHDDVEB4K4%2BX1IZD0%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1798102757\"}],\"max_age\":3600}",
+    "Reporting-Endpoints" : "heroku-nel=\"https://nel.heroku.com/reports?s=XkTLynkg7M12LBEkzAx0pDWMdIBHDDVEB4K4%2BX1IZD0%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1798102757\"",
+    "Server" : "Heroku",
+    "Via" : "1.1 heroku-router",
+    "X-Powered-By" : "Express"
+  },
+  "responseBody" : "Created",
+  "correlationId" : "qa-a018e944-c9e5-4ca3-a29f-7bcf77742b37",
+  "contractViolations" : [ ]
+}, {
+  "sequence" : 4,
+  "startedAt" : "2026-12-24T08:59:17.784750063Z",
+  "durationMs" : 227,
+  "method" : "GET",
+  "pathTemplate" : "/booking/{id}",
+  "url" : "https://restful-booker.herokuapp.com/booking/4435",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "X-Correlation-Id" : "qa-09b3726e-867c-436a-803c-18c1d91cf7f9",
+    "Content-Type" : "application/json"
+  },
+  "status" : 404,
+  "responseHeaders" : {
+    "Content-Length" : "9",
+    "Content-Type" : "text/plain; charset=utf-8",
+    "Date" : "Thu, 24 Dec 2026 08:59:17 GMT",
+    "Etag" : "W/\"9-0gXL1ngzMqISxa6S1zx3F4wtLyg\"",
+    "Nel" : "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+    "Report-To" : "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=XkTLynkg7M12LBEkzAx0pDWMdIBHDDVEB4K4%2BX1IZD0%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1798102757\"}],\"max_age\":3600}",
+    "Reporting-Endpoints" : "heroku-nel=\"https://nel.heroku.com/reports?s=XkTLynkg7M12LBEkzAx0pDWMdIBHDDVEB4K4%2BX1IZD0%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1798102757\"",
+    "Server" : "Heroku",
+    "Via" : "1.1 heroku-router",
+    "X-Powered-By" : "Express"
+  },
+  "responseBody" : "Not Found",
+  "correlationId" : "qa-09b3726e-867c-436a-803c-18c1d91cf7f9",
+  "contractViolations" : [ ]
+} ]

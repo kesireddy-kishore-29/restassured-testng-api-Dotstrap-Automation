@@ -1,0 +1,30 @@
+#2 POST http://localhost:7070/v1/accounts
+correlation: qa-5ab8044d-43ba-4752-a25a-b89ba71cef47
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-5ab8044d-43ba-4752-a25a-b89ba71cef47
+Content-Type: application/json
+
+--- request body ---
+{"handle":"qa-6daaaace0033","displayName":"QA 6daaaace0033","password":"****","region":"eu"}
+
+--- response: 201 in 6 ms ---
+Date: Sat, 02 Jan 2027 09:20:00 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-5ab8044d-43ba-4752-a25a-b89ba71cef47
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 600
+RateLimit-Remaining: 432
+RateLimit-Reset: 8
+Location: /v1/accounts/qa-6daaaace0033
+X-Served-Region: eu
+Content-Length: 181
+
+{"id":"acc_c6e89d82-552d-4923-bf32-f34a7c4e8869","handle":"qa-6daaaace0033","displayName":"QA 6daaaace0033","region":"eu","role":"user","createdAt":"2027-01-02T09:20:00.957717424Z"}

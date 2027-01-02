@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeline</title>
+<style>
+:root{--bg:#fff;--fg:#1d2433;--muted:#5b6475;--line:#e3e7ef;--ok:#1f8f5f;--warn:#b7791f;--bad:#c53030}
+@media (prefers-color-scheme:dark){:root{--bg:#121722;--fg:#e6e9f0;--muted:#9aa3b5;--line:#273044}}
+body{margin:0;padding:24px 16px;background:var(--bg);color:var(--fg);
+  font:14px/1.5 system-ui,sans-serif}
+h1{font-size:18px;margin:0 0 4px} p{color:var(--muted);margin:0 0 16px}
+table{width:100%;border-collapse:collapse}
+td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.n,.ms{color:var(--muted);white-space:nowrap} .s{font-weight:600}
+.s.ok{color:var(--ok)} .s.warn{color:var(--warn)} .s.bad{color:var(--bad)}
+.bar{position:relative;width:45%;min-width:160px}
+.bar span{position:absolute;top:8px;height:10px;border-radius:3px}
+.bar span.ok{background:var(--ok)} .bar span.warn{background:var(--warn)}
+.bar span.bad{background:var(--bad)}
+code{font-size:13px}
+</style></head><body>
+<h1>Past its rate limit, a token gets a 429 problem from every operation</h1>
+<p>com.qaautomation.tests.contract.ErrorContractTest#pastTheLimitEveryOperationIsA429 · passed · 103 call(s) over 10655 ms</p>
+<table><tr><td class="n">1</td><td class="call"><code>POST /v1/accounts</code></td><td class="s ok">201</td><td class="ms">19 ms</td><td class="bar"><span class="ok" style="left:0.09%;width:0.60%" title="+10 ms"></span></td></tr>
+<tr><td class="n">2</td><td class="call"><code>POST /v1/accounts</code></td><td class="s ok">201</td><td class="ms">11 ms</td><td class="bar"><span class="ok" style="left:0.55%;width:0.60%" title="+59 ms"></span></td></tr>
+<tr><td class="n">3</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s ok">200</td><td class="ms">22 ms</td><td class="bar"><span class="ok" style="left:0.73%;width:0.60%" title="+78 ms"></span></td></tr>
+<tr><td class="n">4</td><td class="call"><code>POST /v1/conversations</code></td><td class="s ok">201</td><td class="ms">14 ms</td><td class="bar"><span class="ok" style="left:1.03%;width:0.60%" title="+110 ms"></span></td></tr>
+<tr><td class="n">5</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">21 ms</td><td class="bar"><span class="ok" style="left:1.32%;width:0.60%" title="+141 ms"></span></td></tr>
+<tr><td class="n">6</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">38 ms</td><td class="bar"><span class="ok" style="left:1.55%;width:0.60%" title="+165 ms"></span></td></tr>
+<tr><td class="n">7</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">11 ms</td><td class="bar"><span class="ok" style="left:1.97%;width:0.60%" title="+210 ms"></span></td></tr>
+<tr><td class="n">8</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">16 ms</td><td class="bar"><span class="ok" style="left:2.13%;width:0.60%" title="+227 ms"></span></td></tr>
+<tr><td class="n">9</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">6 ms</td><td class="bar"><span class="ok" style="left:2.45%;width:0.60%" title="+261 ms"></span></td></tr>
+<tr><td class="n">10</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">22 ms</td><td class="bar"><span class="ok" style="left:2.63%;width:0.60%" title="+280 ms"></span></td></tr>
+<tr><td class="n">11</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">12 ms</td><td class="bar"><span class="ok" style="left:2.97%;width:0.60%" title="+316 ms"></span></td></tr>
+<tr><td class="n">12</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">22 ms</td><td class="bar"><span class="ok" style="left:3.11%;width:0.60%" title="+331 ms"></span></td></tr>
+<tr><td class="n">13</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">33 ms</td><td class="bar"><span class="ok" style="left:3.46%;width:0.60%" title="+369 ms"></span></td></tr>
+<tr><td class="n">14</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">6 ms</td><td class="bar"><span class="ok" style="left:3.88%;width:0.60%" title="+413 ms"></span></td></tr>
+<tr><td class="n">15</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">21 ms</td><td class="bar"><span class="ok" style="left:4.07%;width:0.60%" title="+434 ms"></span></td></tr>
+<tr><td class="n">16</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">9 ms</td><td class="bar"><span class="ok" style="left:4.36%;width:0.60%" title="+465 ms"></span></td></tr>
+<tr><td class="n">17</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">20 ms</td><td class="bar"><span class="ok" style="left:4.53%;width:0.60%" title="+483 ms"></span></td></tr>
+<tr><td class="n">18</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">10 ms</td><td class="bar"><span class="ok" style="left:4.87%;width:0.60%" title="+519 ms"></span></td></tr>
+<tr><td class="n">19</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">10 ms</td><td class="bar"><span class="ok" style="left:5.10%;width:0.60%" title="+543 ms"></span></td></tr>
+<tr><td class="n">20</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">21 ms</td><td class="bar"><span class="ok" style="left:5.22%;width:0.60%" title="+556 ms"></span></td></tr>
+<tr><td class="n">21</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">11 ms</td><td class="bar"><span class="ok" style="left:5.49%;width:0.60%" title="+585 ms"></span></td></tr>
+<tr><td class="n">22</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">22 ms</td><td class="bar"><span class="ok" style="left:5.75%;width:0.60%" title="+613 ms"></span></td></tr>
+<tr><td class="n">23</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">22 ms</td><td class="bar"><span class="ok" style="left:6.00%;width:0.60%" title="+639 ms"></span></td></tr>
+<tr><td class="n">24</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">6 ms</td><td class="bar"><span class="ok" style="left:6.30%;width:0.60%" title="+671 ms"></span></td></tr>
+<tr><td class="n">25</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">11 ms</td><td class="bar"><span class="ok" style="left:6.53%;width:0.60%" title="+696 ms"></span></td></tr>
+<tr><td class="n">26</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">20 ms</td><td class="bar"><span class="ok" style="left:6.73%;width:0.60%" title="+717 ms"></span></td></tr>
+<tr><td class="n">27</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">21 ms</td><td class="bar"><span class="ok" style="left:7.03%;width:0.60%" title="+749 ms"></span></td></tr>
+<tr><td class="n">28</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">19 ms</td><td class="bar"><span class="ok" style="left:7.29%;width:0.60%" title="+777 ms"></span></td></tr>
+<tr><td class="n">29</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">14 ms</td><td class="bar"><span class="ok" style="left:7.60%;width:0.60%" title="+810 ms"></span></td></tr>
+<tr><td class="n">30</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">16 ms</td><td class="bar"><span class="ok" style="left:7.83%;width:0.60%" title="+834 ms"></span></td></tr>
+<tr><td class="n">31</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">28 ms</td><td class="bar"><span class="ok" style="left:8.13%;width:0.60%" title="+866 ms"></span></td></tr>
+<tr><td class="n">32</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">19 ms</td><td class="bar"><span class="ok" style="left:8.51%;width:0.60%" title="+907 ms"></span></td></tr>
+<tr><td class="n">33</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">13 ms</td><td class="bar"><span class="ok" style="left:8.76%;width:0.60%" title="+933 ms"></span></td></tr>
+<tr><td class="n">34</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">13 ms</td><td class="bar"><span class="ok" style="left:8.94%;width:0.60%" title="+953 ms"></span></td></tr>
+<tr><td class="n">35</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">9 ms</td><td class="bar"><span class="ok" style="left:9.15%;width:0.60%" title="+975 ms"></span></td></tr>
+<tr><td class="n">36</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">26 ms</td><td class="bar"><span class="ok" style="left:9.25%;width:0.60%" title="+986 ms"></span></td></tr>
+<tr><td class="n">37</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">12 ms</td><td class="bar"><span class="ok" style="left:9.52%;width:0.60%" title="+1014 ms"></span></td></tr>
+<tr><td class="n">38</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">12 ms</td><td class="bar"><span class="ok" style="left:9.66%;width:0.60%" title="+1029 ms"></span></td></tr>
+<tr><td class="n">39</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">16 ms</td><td class="bar"><span class="ok" style="left:9.82%;width:0.60%" title="+1046 ms"></span></td></tr>
+<tr><td class="n">40</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">9 ms</td><td class="bar"><span class="ok" style="left:10.00%;width:0.60%" title="+1065 ms"></span></td></tr>
+<tr><td class="n">41</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">10 ms</td><td class="bar"><span class="ok" style="left:10.11%;width:0.60%" title="+1077 ms"></span></td></tr>
+<tr><td class="n">42</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">12 ms</td><td class="bar"><span class="ok" style="left:10.27%;width:0.60%" title="+1094 ms"></span></td></tr>
+<tr><td class="n">43</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">14 ms</td><td class="bar"><span class="ok" style="left:10.54%;width:0.60%" title="+1123 ms"></span></td></tr>
+<tr><td class="n">44</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">12 ms</td><td class="bar"><span class="ok" style="left:10.70%;width:0.60%" title="+1140 ms"></span></td></tr>
+<tr><td class="n">45</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">6 ms</td><td class="bar"><span class="ok" style="left:10.92%;width:0.60%" title="+1163 ms"></span></td></tr>
+<tr><td class="n">46</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">12 ms</td><td class="bar"><span class="ok" style="left:11.01%;width:0.60%" title="+1173 ms"></span></td></tr>
+<tr><td class="n">47</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">10 ms</td><td class="bar"><span class="ok" style="left:11.15%;width:0.60%" title="+1188 ms"></span></td></tr>
+<tr><td class="n">48</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">21 ms</td><td class="bar"><span class="ok" style="left:11.27%;width:0.60%" title="+1201 ms"></span></td></tr>
+<tr><td class="n">49</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">12 ms</td><td class="bar"><span class="ok" style="left:11.50%;width:0.60%" title="+1225 ms"></span></td></tr>
+<tr><td class="n">50</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">9 ms</td><td class="bar"><span class="ok" style="left:11.64%;width:0.60%" title="+1240 ms"></span></td></tr>
+<tr><td class="n">51</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">6 ms</td><td class="bar"><span class="ok" style="left:11.74%;width:0.60%" title="+1251 ms"></span></td></tr>
+<tr><td class="n">52</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">6 ms</td><td class="bar"><span class="ok" style="left:11.83%;width:0.60%" title="+1261 ms"></span></td></tr>
+<tr><td class="n">53</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">4 ms</td><td class="bar"><span class="ok" style="left:11.92%;width:0.60%" title="+1270 ms"></span></td></tr>
+<tr><td class="n">54</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">3 ms</td><td class="bar"><span class="ok" style="left:12.10%;width:0.60%" title="+1289 ms"></span></td></tr>
+<tr><td class="n">55</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">7 ms</td><td class="bar"><span class="ok" style="left:12.17%;width:0.60%" title="+1297 ms"></span></td></tr>
+<tr><td class="n">56</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">5 ms</td><td class="bar"><span class="ok" style="left:12.26%;width:0.60%" title="+1306 ms"></span></td></tr>
+<tr><td class="n">57</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">13 ms</td><td class="bar"><span class="ok" style="left:12.38%;width:0.60%" title="+1319 ms"></span></td></tr>
+<tr><td class="n">58</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">18 ms</td><td class="bar"><span class="ok" style="left:12.63%;width:0.60%" title="+1346 ms"></span></td></tr>
+<tr><td class="n">59</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">4 ms</td><td class="bar"><span class="ok" style="left:12.90%;width:0.60%" title="+1374 ms"></span></td></tr>
+<tr><td class="n">60</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">18 ms</td><td class="bar"><span class="ok" style="left:13.02%;width:0.60%" title="+1387 ms"></span></td></tr>
+<tr><td class="n">61</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">10 ms</td><td class="bar"><span class="ok" style="left:13.31%;width:0.60%" title="+1418 ms"></span></td></tr>
+<tr><td class="n">62</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">8 ms</td><td class="bar"><span class="ok" style="left:13.42%;width:0.60%" title="+1430 ms"></span></td></tr>
+<tr><td class="n">63</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">14 ms</td><td class="bar"><span class="ok" style="left:13.51%;width:0.60%" title="+1440 ms"></span></td></tr>
+<tr><td class="n">64</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">12 ms</td><td class="bar"><span class="warn" style="left:13.66%;width:0.60%" title="+1456 ms"></span></td></tr>
+<tr><td class="n">65</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s warn">429</td><td class="ms">6 ms</td><td class="bar"><span class="warn" style="left:14.11%;width:0.60%" title="+1503 ms"></span></td></tr>
+<tr><td class="n">66</td><td class="call"><code>POST /v1/accounts</code></td><td class="s warn">429</td><td class="ms">7 ms</td><td class="bar"><span class="warn" style="left:14.47%;width:0.60%" title="+1542 ms"></span></td></tr>
+<tr><td class="n">67</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">11 ms</td><td class="bar"><span class="warn" style="left:14.84%;width:0.60%" title="+1581 ms"></span></td></tr>
+<tr><td class="n">68</td><td class="call"><code>PATCH /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">5 ms</td><td class="bar"><span class="warn" style="left:15.26%;width:0.60%" title="+1626 ms"></span></td></tr>
+<tr><td class="n">69</td><td class="call"><code>DELETE /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">6 ms</td><td class="bar"><span class="warn" style="left:15.56%;width:0.60%" title="+1658 ms"></span></td></tr>
+<tr><td class="n">70</td><td class="call"><code>GET /v1/accounts/{handle}</code></td><td class="s warn">429</td><td class="ms">5 ms</td><td class="bar"><span class="warn" style="left:16.01%;width:0.60%" title="+1706 ms"></span></td></tr>
+<tr><td class="n">71</td><td class="call"><code>POST /v1/conversations</code></td><td class="s warn">429</td><td class="ms">2 ms</td><td class="bar"><span class="warn" style="left:16.42%;width:0.60%" title="+1750 ms"></span></td></tr>
+<tr><td class="n">72</td><td class="call"><code>GET /v1/conversations</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:16.67%;width:0.60%" title="+1776 ms"></span></td></tr>
+<tr><td class="n">73</td><td class="call"><code>GET /v1/conversations/{id}</code></td><td class="s warn">429</td><td class="ms">2 ms</td><td class="bar"><span class="warn" style="left:16.87%;width:0.60%" title="+1797 ms"></span></td></tr>
+<tr><td class="n">74</td><td class="call"><code>GET /v1/conversations/{id}/messages</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:17.03%;width:0.60%" title="+1815 ms"></span></td></tr>
+<tr><td class="n">75</td><td class="call"><code>POST /v1/conversations/{id}/messages</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:17.26%;width:0.60%" title="+1839 ms"></span></td></tr>
+<tr><td class="n">76</td><td class="call"><code>POST /v1/conversations/{id}/read</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:17.48%;width:0.60%" title="+1863 ms"></span></td></tr>
+<tr><td class="n">77</td><td class="call"><code>POST /v1/conversations/{id}/close</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:17.67%;width:0.60%" title="+1883 ms"></span></td></tr>
+<tr><td class="n">78</td><td class="call"><code>GET /v1/credits/balance</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:17.88%;width:0.60%" title="+1905 ms"></span></td></tr>
+<tr><td class="n">79</td><td class="call"><code>GET /v1/credits/ledger</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:18.06%;width:0.60%" title="+1924 ms"></span></td></tr>
+<tr><td class="n">80</td><td class="call"><code>POST /v1/credits/purchases</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:18.26%;width:0.60%" title="+1946 ms"></span></td></tr>
+<tr><td class="n">81</td><td class="call"><code>GET /v1/admin/stats</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:18.43%;width:0.60%" title="+1964 ms"></span></td></tr>
+<tr><td class="n">82</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:23.29%;width:0.60%" title="+2482 ms"></span></td></tr>
+<tr><td class="n">83</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:28.05%;width:0.60%" title="+2989 ms"></span></td></tr>
+<tr><td class="n">84</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:32.81%;width:0.60%" title="+3496 ms"></span></td></tr>
+<tr><td class="n">85</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:37.57%;width:0.60%" title="+4003 ms"></span></td></tr>
+<tr><td class="n">86</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:42.32%;width:0.60%" title="+4509 ms"></span></td></tr>
+<tr><td class="n">87</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">4 ms</td><td class="bar"><span class="warn" style="left:47.09%;width:0.60%" title="+5017 ms"></span></td></tr>
+<tr><td class="n">88</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:51.84%;width:0.60%" title="+5524 ms"></span></td></tr>
+<tr><td class="n">89</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:56.60%;width:0.60%" title="+6031 ms"></span></td></tr>
+<tr><td class="n">90</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:61.35%;width:0.60%" title="+6537 ms"></span></td></tr>
+<tr><td class="n">91</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:66.10%;width:0.60%" title="+7043 ms"></span></td></tr>
+<tr><td class="n">92</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:70.85%;width:0.60%" title="+7549 ms"></span></td></tr>
+<tr><td class="n">93</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">3 ms</td><td class="bar"><span class="warn" style="left:75.61%;width:0.60%" title="+8056 ms"></span></td></tr>
+<tr><td class="n">94</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">4 ms</td><td class="bar"><span class="warn" style="left:80.37%;width:0.60%" title="+8563 ms"></span></td></tr>
+<tr><td class="n">95</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">4 ms</td><td class="bar"><span class="warn" style="left:85.12%;width:0.60%" title="+9070 ms"></span></td></tr>
+<tr><td class="n">96</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">4 ms</td><td class="bar"><span class="warn" style="left:89.89%;width:0.60%" title="+9578 ms"></span></td></tr>
+<tr><td class="n">97</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s warn">429</td><td class="ms">7 ms</td><td class="bar"><span class="warn" style="left:94.67%;width:0.60%" title="+10087 ms"></span></td></tr>
+<tr><td class="n">98</td><td class="call"><code>GET /v1/accounts/me</code></td><td class="s ok">200</td><td class="ms">7 ms</td><td class="bar"><span class="ok" style="left:99.47%;width:0.60%" title="+10598 ms"></span></td></tr>
+<tr><td class="n">99</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s ok">200</td><td class="ms">13 ms</td><td class="bar"><span class="ok" style="left:99.60%;width:0.60%" title="+10612 ms"></span></td></tr>
+<tr><td class="n">100</td><td class="call"><code>DELETE /v1/accounts/me</code></td><td class="s ok">204</td><td class="ms">6 ms</td><td class="bar"><span class="ok" style="left:99.75%;width:0.60%" title="+10628 ms"></span></td></tr>
+<tr><td class="n">101</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s warn">401</td><td class="ms">5 ms</td><td class="bar"><span class="warn" style="left:99.86%;width:0.60%" title="+10640 ms"></span></td></tr>
+<tr><td class="n">102</td><td class="call"><code>DELETE /v1/accounts/me</code></td><td class="s ok">204</td><td class="ms">2 ms</td><td class="bar"><span class="ok" style="left:99.94%;width:0.60%" title="+10649 ms"></span></td></tr>
+<tr><td class="n">103</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s warn">401</td><td class="ms">2 ms</td><td class="bar"><span class="warn" style="left:99.98%;width:0.60%" title="+10653 ms"></span></td></tr>
+</table>
+</body></html>

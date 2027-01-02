@@ -1,0 +1,26 @@
+#6 GET http://localhost:7070/v1/admin/stats
+correlation: qa-f5f35116-f0bf-4142-b83e-2ff46735f003
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-f5f35116-f0bf-4142-b83e-2ff46735f003
+Content-Type: application/json
+
+--- response: 200 in 14 ms ---
+Date: Sat, 02 Jan 2027 09:20:01 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-f5f35116-f0bf-4142-b83e-2ff46735f003
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 59
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 46
+
+{"accounts":5,"conversations":2,"purchases":0}

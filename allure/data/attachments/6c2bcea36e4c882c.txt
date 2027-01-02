@@ -1,0 +1,26 @@
+#4 GET http://localhost:7070/v1/accounts/qa-nobody-here
+correlation: qa-e66c721c-92a6-4d8a-9266-d802bb8b6bf2
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-e66c721c-92a6-4d8a-9266-d802bb8b6bf2
+Content-Type: application/json
+
+--- response: 404 in 15 ms ---
+Date: Sat, 02 Jan 2027 09:19:41 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-e66c721c-92a6-4d8a-9266-d802bb8b6bf2
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 247
+
+{"type":"https://reference-service.example/problems/not-found","title":"Not found","status":404,"detail":"No account with handle 'qa-nobody-here'.","instance":"/v1/accounts/qa-nobody-here","correlationId":"qa-e66c721c-92a6-4d8a-9266-d802bb8b6bf2"}

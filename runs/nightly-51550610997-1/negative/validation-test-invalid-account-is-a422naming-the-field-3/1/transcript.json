@@ -1,0 +1,34 @@
+[ {
+  "sequence" : 1,
+  "startedAt" : "2026-12-24T08:59:13.391839576Z",
+  "durationMs" : 13,
+  "method" : "POST",
+  "pathTemplate" : "/v1/accounts",
+  "url" : "http://localhost:7070/v1/accounts",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "X-Correlation-Id" : "qa-fa5ae74b-511f-4d3b-8366-b1f84bf790ab",
+    "Content-Type" : "application/json"
+  },
+  "requestBody" : "{\"handle\":\"qa-766de8555f85\",\"displayName\":\"Name\",\"password\":\"****\",\"region\":\"eu\"}",
+  "status" : 422,
+  "responseHeaders" : {
+    "Date" : "Thu, 24 Dec 2026 08:59:13 GMT",
+    "Content-Type" : "application/problem+json",
+    "X-Correlation-Id" : "qa-fa5ae74b-511f-4d3b-8366-b1f84bf790ab",
+    "X-Content-Type-Options" : "nosniff",
+    "X-Frame-Options" : "DENY",
+    "Content-Security-Policy" : "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy" : "no-referrer",
+    "Strict-Transport-Security" : "max-age=31536000; includeSubDomains",
+    "Cache-Control" : "no-store",
+    "Vary" : "Origin",
+    "RateLimit-Limit" : "600",
+    "RateLimit-Remaining" : "585",
+    "RateLimit-Reset" : "9",
+    "Content-Length" : "299"
+  },
+  "responseBody" : "{\"type\":\"https://reference-service.example/problems/validation-failed\",\"title\":\"Validation failed\",\"status\":422,\"detail\":\"One or more fields are invalid.\",\"instance\":\"/v1/accounts\",\"correlationId\":\"qa-fa5ae74b-511f-4d3b-8366-b1f84bf790ab\",\"errors\":[{\"field\":\"password\",\"message\":\"8-72 characters\"}]}",
+  "correlationId" : "qa-fa5ae74b-511f-4d3b-8366-b1f84bf790ab",
+  "contractViolations" : [ ]
+} ]

@@ -1,0 +1,30 @@
+#4 POST http://localhost:7070/v1/credits/purchases
+correlation: qa-26517854-f288-490c-ae54-8c4528512379
+
+--- request headers ---
+Accept: application/json
+Idempotency-Key: qa-d7fd2c76f4fd423cb44518ad96e36538
+X-Correlation-Id: qa-26517854-f288-490c-ae54-8c4528512379
+Content-Type: application/json
+
+--- request body ---
+{"packId":"pack-50"}
+
+--- response: 409 in 5 ms ---
+Date: Sat, 02 Jan 2027 09:19:47 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-26517854-f288-490c-ae54-8c4528512379
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 334
+
+{"type":"https://reference-service.example/problems/idempotency-key-reused","title":"Idempotency-Key reused with a different request","status":409,"detail":"This key already completed a different purchase. Use a new key for a new purchase.","instance":"/v1/credits/purchases","correlationId":"qa-26517854-f288-490c-ae54-8c4528512379"}

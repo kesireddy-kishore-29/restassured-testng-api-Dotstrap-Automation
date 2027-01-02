@@ -1,0 +1,26 @@
+#15 POST http://localhost:7070/v1/conversations/cnv_ba0d6f4e-ea7c-47d7-90cc-a755c065aed5/close
+correlation: qa-029ee9fa-0f5f-46f4-aeed-b6942d1944ab
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-029ee9fa-0f5f-46f4-aeed-b6942d1944ab
+Content-Type: application/json
+
+--- response: 200 in 4 ms ---
+Date: Sat, 02 Jan 2027 09:20:02 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-029ee9fa-0f5f-46f4-aeed-b6942d1944ab
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 53
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 284
+
+{"id":"cnv_ba0d6f4e-ea7c-47d7-90cc-a755c065aed5","subject":"OpenAPI journey","status":"closed","region":"us","participants":["qa-55babccab64d","qa-5766c2fe7407"],"messageCount":2,"unreadCount":0,"createdAt":"2027-01-02T09:20:02.329130256Z","closedAt":"2027-01-02T09:20:02.440840179Z"}

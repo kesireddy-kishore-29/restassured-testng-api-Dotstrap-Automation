@@ -1,0 +1,29 @@
+#66 POST http://localhost:7070/v1/accounts
+correlation: qa-6f6829dd-4b17-4bc2-88bc-c58f4b3bda8d
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-6f6829dd-4b17-4bc2-88bc-c58f4b3bda8d
+Content-Type: application/json
+
+--- request body ---
+{"handle":"qa-845a62631ffa","displayName":"QA 845a62631ffa","password":"****","region":"eu"}
+
+--- response: 429 in 6 ms ---
+Date: Sat, 02 Jan 2027 09:20:02 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-6f6829dd-4b17-4bc2-88bc-c58f4b3bda8d
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 0
+RateLimit-Reset: 9
+Retry-After: 9
+Content-Length: 238
+
+{"type":"https://reference-service.example/problems/rate-limited","title":"Too many requests","status":429,"detail":"Slow down; retry after 9 second(s).","instance":"/v1/accounts","correlationId":"qa-6f6829dd-4b17-4bc2-88bc-c58f4b3bda8d"}

@@ -1,0 +1,26 @@
+#3 POST http://localhost:7070/v1/conversations/cnv_does-not-exist/read
+correlation: qa-901c686b-a692-4b0a-b36f-f3c01f26862e
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-901c686b-a692-4b0a-b36f-f3c01f26862e
+Content-Type: application/json
+
+--- response: 404 in 12 ms ---
+Date: Sat, 02 Jan 2027 09:20:02 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-901c686b-a692-4b0a-b36f-f3c01f26862e
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 59
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 258
+
+{"type":"https://reference-service.example/problems/not-found","title":"Not found","status":404,"detail":"No conversation 'cnv_does-not-exist'.","instance":"/v1/conversations/cnv_does-not-exist/read","correlationId":"qa-901c686b-a692-4b0a-b36f-f3c01f26862e"}

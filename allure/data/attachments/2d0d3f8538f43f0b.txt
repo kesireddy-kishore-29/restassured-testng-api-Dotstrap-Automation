@@ -1,0 +1,34 @@
+#3 POST http://localhost:7070/v1/credits/purchases
+correlation: qa-4c8608ea-1e0b-4bc0-9c96-c472728175c7
+
+--- request headers ---
+Accept: application/json
+Idempotency-Key: qa-6d6d306978694138a40aae541086d5b8
+X-Fault-Key: 931326a6-b995-4378-bede-6156212851fc
+X-Fault: drop-response
+X-Correlation-Id: qa-4c8608ea-1e0b-4bc0-9c96-c472728175c7
+Content-Type: application/json
+
+--- request body ---
+{"packId":"pack-10"}
+
+--- response: 503 in 87 ms ---
+Date: Sat, 02 Jan 2027 09:19:46 GMT
+Content-Type: application/problem+json;charset=utf-8
+X-Correlation-Id: qa-4c8608ea-1e0b-4bc0-9c96-c472728175c7
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 59
+RateLimit-Reset: 10
+X-Served-Region: eu
+Location: /v1/credits/purchases/pur_0013da31-8440-41c8-97e1-a562a295bf1b
+Retry-After: 1
+Content-Length: 285
+
+{"type":"https://reference-service.example/problems/fault-injected","title":"Service unavailable (injected)","status":503,"detail":"Injected: the request completed but the response was lost.","instance":"/v1/credits/purchases","correlationId":"qa-4c8608ea-1e0b-4bc0-9c96-c472728175c7"}

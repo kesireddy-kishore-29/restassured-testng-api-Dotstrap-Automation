@@ -1,0 +1,26 @@
+#7 GET http://localhost:7070/v1/accounts/me
+correlation: qa-ceab9628-5f9f-44cd-81c3-9c9ebb56e96f
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-ceab9628-5f9f-44cd-81c3-9c9ebb56e96f
+Content-Type: application/json
+
+--- response: 401 in 8 ms ---
+Date: Sat, 02 Jan 2027 09:19:44 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-ceab9628-5f9f-44cd-81c3-9c9ebb56e96f
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 55
+RateLimit-Reset: 10
+WWW-Authenticate: Bearer error="invalid_token"
+Content-Length: 223
+
+{"type":"https://reference-service.example/problems/token-expired","title":"Token expired","status":401,"detail":"Request a new token.","instance":"/v1/accounts/me","correlationId":"qa-ceab9628-5f9f-44cd-81c3-9c9ebb56e96f"}

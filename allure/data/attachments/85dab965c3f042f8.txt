@@ -1,0 +1,26 @@
+#4 GET http://localhost:7070/v1/accounts/me
+correlation: qa-04506818-5296-475e-98f2-92c9bf5f9a05
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-04506818-5296-475e-98f2-92c9bf5f9a05
+Content-Type: application/json
+
+--- response: 200 in 14 ms ---
+Date: Sat, 02 Jan 2027 09:19:31 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-04506818-5296-475e-98f2-92c9bf5f9a05
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 179
+
+{"id":"acc_66630cd6-479e-44f3-9b5e-a98778c6b971","handle":"qa-74af47db7f94","displayName":"Ava Lindqvist","region":"eu","role":"user","createdAt":"2027-01-02T09:19:30.793546399Z"}

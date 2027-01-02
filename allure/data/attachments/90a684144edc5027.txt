@@ -1,0 +1,26 @@
+#5 GET http://localhost:7070/v1/credits/balance
+correlation: qa-e15599e4-6a21-4530-9143-7155c0b621b1
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-e15599e4-6a21-4530-9143-7155c0b621b1
+Content-Type: application/json
+
+--- response: 200 in 9 ms ---
+Date: Sat, 02 Jan 2027 09:19:47 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-e15599e4-6a21-4530-9143-7155c0b621b1
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 57
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 90
+
+{"balance":15,"currency":"credits","accountId":"acc_5f3135f9-20c4-4754-90ad-823610040d1b"}

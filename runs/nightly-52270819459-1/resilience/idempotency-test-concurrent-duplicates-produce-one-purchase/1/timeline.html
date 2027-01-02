@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeline</title>
+<style>
+:root{--bg:#fff;--fg:#1d2433;--muted:#5b6475;--line:#e3e7ef;--ok:#1f8f5f;--warn:#b7791f;--bad:#c53030}
+@media (prefers-color-scheme:dark){:root{--bg:#121722;--fg:#e6e9f0;--muted:#9aa3b5;--line:#273044}}
+body{margin:0;padding:24px 16px;background:var(--bg);color:var(--fg);
+  font:14px/1.5 system-ui,sans-serif}
+h1{font-size:18px;margin:0 0 4px} p{color:var(--muted);margin:0 0 16px}
+table{width:100%;border-collapse:collapse}
+td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.n,.ms{color:var(--muted);white-space:nowrap} .s{font-weight:600}
+.s.ok{color:var(--ok)} .s.warn{color:var(--warn)} .s.bad{color:var(--bad)}
+.bar{position:relative;width:45%;min-width:160px}
+.bar span{position:absolute;top:8px;height:10px;border-radius:3px}
+.bar span.ok{background:var(--ok)} .bar span.warn{background:var(--warn)}
+.bar span.bad{background:var(--bad)}
+code{font-size:13px}
+</style></head><body>
+<h1>Six concurrent duplicates: one purchase, five replays, one charge</h1>
+<p>com.qaautomation.tests.resilience.IdempotencyTest#concurrentDuplicatesProduceOnePurchase · passed · 17 call(s) over 1687 ms</p>
+<table><tr><td class="n">1</td><td class="call"><code>POST /v1/accounts</code></td><td class="s ok">201</td><td class="ms">338 ms</td><td class="bar"><span class="ok" style="left:43.57%;width:20.04%" title="+735 ms"></span></td></tr>
+<tr><td class="n">2</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s ok">200</td><td class="ms">58 ms</td><td class="bar"><span class="ok" style="left:81.15%;width:3.44%" title="+1369 ms"></span></td></tr>
+<tr><td class="n">3</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s ok">200</td><td class="ms">58 ms</td><td class="bar"><span class="ok" style="left:81.39%;width:3.44%" title="+1373 ms"></span></td></tr>
+<tr><td class="n">5</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s ok">200</td><td class="ms">56 ms</td><td class="bar"><span class="ok" style="left:81.80%;width:3.32%" title="+1380 ms"></span></td></tr>
+<tr><td class="n">6</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s ok">200</td><td class="ms">56 ms</td><td class="bar"><span class="ok" style="left:81.92%;width:3.32%" title="+1382 ms"></span></td></tr>
+<tr><td class="n">7</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s ok">200</td><td class="ms">55 ms</td><td class="bar"><span class="ok" style="left:82.04%;width:3.26%" title="+1384 ms"></span></td></tr>
+<tr><td class="n">4</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s ok">200</td><td class="ms">67 ms</td><td class="bar"><span class="ok" style="left:81.74%;width:3.97%" title="+1379 ms"></span></td></tr>
+<tr><td class="n">12</td><td class="call"><code>POST /v1/credits/purchases</code></td><td class="s ok">200</td><td class="ms">51 ms</td><td class="bar"><span class="ok" style="left:89.27%;width:3.02%" title="+1506 ms"></span></td></tr>
+<tr><td class="n">13</td><td class="call"><code>POST /v1/credits/purchases</code></td><td class="s ok">200</td><td class="ms">50 ms</td><td class="bar"><span class="ok" style="left:89.39%;width:2.96%" title="+1508 ms"></span></td></tr>
+<tr><td class="n">8</td><td class="call"><code>POST /v1/credits/purchases</code></td><td class="s ok">200</td><td class="ms">69 ms</td><td class="bar"><span class="ok" style="left:88.38%;width:4.09%" title="+1491 ms"></span></td></tr>
+<tr><td class="n">10</td><td class="call"><code>POST /v1/credits/purchases</code></td><td class="s ok">200</td><td class="ms">63 ms</td><td class="bar"><span class="ok" style="left:88.74%;width:3.73%" title="+1497 ms"></span></td></tr>
+<tr><td class="n">9</td><td class="call"><code>POST /v1/credits/purchases</code></td><td class="s ok">200</td><td class="ms">69 ms</td><td class="bar"><span class="ok" style="left:88.44%;width:4.09%" title="+1492 ms"></span></td></tr>
+<tr><td class="n">11</td><td class="call"><code>POST /v1/credits/purchases</code></td><td class="s ok">201</td><td class="ms">60 ms</td><td class="bar"><span class="ok" style="left:89.15%;width:3.56%" title="+1504 ms"></span></td></tr>
+<tr><td class="n">14</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s ok">200</td><td class="ms">9 ms</td><td class="bar"><span class="ok" style="left:95.49%;width:0.60%" title="+1611 ms"></span></td></tr>
+<tr><td class="n">15</td><td class="call"><code>GET /v1/credits/balance</code></td><td class="s ok">200</td><td class="ms">12 ms</td><td class="bar"><span class="ok" style="left:96.56%;width:0.71%" title="+1629 ms"></span></td></tr>
+<tr><td class="n">16</td><td class="call"><code>DELETE /v1/accounts/me</code></td><td class="s ok">204</td><td class="ms">8 ms</td><td class="bar"><span class="ok" style="left:98.46%;width:0.60%" title="+1661 ms"></span></td></tr>
+<tr><td class="n">17</td><td class="call"><code>POST /v1/auth/token</code></td><td class="s warn">401</td><td class="ms">7 ms</td><td class="bar"><span class="warn" style="left:99.59%;width:0.60%" title="+1680 ms"></span></td></tr>
+</table>
+</body></html>

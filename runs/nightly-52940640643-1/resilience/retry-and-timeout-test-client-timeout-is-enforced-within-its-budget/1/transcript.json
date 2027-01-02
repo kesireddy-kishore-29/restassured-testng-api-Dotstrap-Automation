@@ -1,0 +1,170 @@
+[ {
+  "sequence" : 1,
+  "startedAt" : "2026-12-31T09:35:28.906086278Z",
+  "durationMs" : 13,
+  "method" : "POST",
+  "pathTemplate" : "/v1/accounts",
+  "url" : "http://localhost:7070/v1/accounts",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "X-Correlation-Id" : "qa-749efc4a-74ee-4c22-9b75-9a4f5ab3e234",
+    "Content-Type" : "application/json"
+  },
+  "requestBody" : "{\"handle\":\"qa-bb85326ddaa4\",\"displayName\":\"QA bb85326ddaa4\",\"password\":\"****\",\"region\":\"eu\"}",
+  "status" : 201,
+  "responseHeaders" : {
+    "Date" : "Thu, 31 Dec 2026 09:35:28 GMT",
+    "Content-Type" : "application/json",
+    "X-Correlation-Id" : "qa-749efc4a-74ee-4c22-9b75-9a4f5ab3e234",
+    "X-Content-Type-Options" : "nosniff",
+    "X-Frame-Options" : "DENY",
+    "Content-Security-Policy" : "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy" : "no-referrer",
+    "Strict-Transport-Security" : "max-age=31536000; includeSubDomains",
+    "Cache-Control" : "no-store",
+    "Vary" : "Origin",
+    "RateLimit-Limit" : "600",
+    "RateLimit-Remaining" : "579",
+    "RateLimit-Reset" : "9",
+    "Location" : "/v1/accounts/qa-bb85326ddaa4",
+    "X-Served-Region" : "eu",
+    "Content-Length" : "181"
+  },
+  "responseBody" : "{\"id\":\"acc_cc875cdb-eece-42c5-a107-63edc6482b2d\",\"handle\":\"qa-bb85326ddaa4\",\"displayName\":\"QA bb85326ddaa4\",\"region\":\"eu\",\"role\":\"user\",\"createdAt\":\"2026-12-31T09:35:28.917613419Z\"}",
+  "correlationId" : "qa-749efc4a-74ee-4c22-9b75-9a4f5ab3e234",
+  "contractViolations" : [ ]
+}, {
+  "sequence" : 2,
+  "startedAt" : "2026-12-31T09:35:28.935770690Z",
+  "durationMs" : 12,
+  "method" : "POST",
+  "pathTemplate" : "/v1/auth/token",
+  "url" : "http://localhost:7070/v1/auth/token",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "X-Correlation-Id" : "qa-ec24d24d-0471-4544-a01a-180e6fa93fe5",
+    "Content-Type" : "application/json"
+  },
+  "requestBody" : "{\"handle\":\"qa-bb85326ddaa4\",\"password\":\"****\"}",
+  "status" : 200,
+  "responseHeaders" : {
+    "Date" : "Thu, 31 Dec 2026 09:35:28 GMT",
+    "Content-Type" : "application/json",
+    "X-Correlation-Id" : "qa-ec24d24d-0471-4544-a01a-180e6fa93fe5",
+    "X-Content-Type-Options" : "nosniff",
+    "X-Frame-Options" : "DENY",
+    "Content-Security-Policy" : "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy" : "no-referrer",
+    "Strict-Transport-Security" : "max-age=31536000; includeSubDomains",
+    "Cache-Control" : "no-store",
+    "Vary" : "Origin",
+    "RateLimit-Limit" : "600",
+    "RateLimit-Remaining" : "576",
+    "RateLimit-Reset" : "9",
+    "Content-Length" : "153"
+  },
+  "responseBody" : "{\"accessToken\":\"****\",\"tokenType\":\"Bearer\",\"expiresIn\":900,\"accountId\":\"acc_cc875cdb-eece-42c5-a107-63edc6482b2d\"}",
+  "correlationId" : "qa-ec24d24d-0471-4544-a01a-180e6fa93fe5",
+  "contractViolations" : [ ]
+}, {
+  "sequence" : 3,
+  "startedAt" : "2026-12-31T09:35:28.952750790Z",
+  "durationMs" : 820,
+  "method" : "GET",
+  "pathTemplate" : "/v1/accounts/me",
+  "url" : "http://localhost:7070/v1/accounts/me",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "X-Fault" : "latency=4000",
+    "X-Fault-Key" : "e440a0f9-a363-4bce-bc48-4f1a4f36f639",
+    "X-Correlation-Id" : "qa-de0b6bad-0fa1-4b42-8531-cbc7ad1436b7",
+    "Content-Type" : "application/json"
+  },
+  "responseHeaders" : { },
+  "correlationId" : "qa-de0b6bad-0fa1-4b42-8531-cbc7ad1436b7",
+  "error" : "SocketTimeoutException: Read timed out",
+  "contractViolations" : [ ]
+}, {
+  "sequence" : 4,
+  "startedAt" : "2026-12-31T09:35:29.776837625Z",
+  "durationMs" : 806,
+  "method" : "GET",
+  "pathTemplate" : "/v1/accounts/me",
+  "url" : "http://localhost:7070/v1/accounts/me",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "X-Fault" : "latency=4000",
+    "X-Fault-Key" : "e440a0f9-a363-4bce-bc48-4f1a4f36f639",
+    "X-Correlation-Id" : "qa-6564a385-ba46-40c8-b620-a43da04843ff",
+    "Content-Type" : "application/json"
+  },
+  "responseHeaders" : { },
+  "correlationId" : "qa-6564a385-ba46-40c8-b620-a43da04843ff",
+  "error" : "SocketTimeoutException: Read timed out",
+  "contractViolations" : [ ]
+}, {
+  "sequence" : 5,
+  "startedAt" : "2026-12-31T09:35:30.590952857Z",
+  "durationMs" : 5,
+  "method" : "DELETE",
+  "pathTemplate" : "/v1/accounts/me",
+  "url" : "http://localhost:7070/v1/accounts/me",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "X-Correlation-Id" : "qa-678220cd-1b6a-40cf-9d37-ae8aae234bb2",
+    "Content-Type" : "application/json"
+  },
+  "status" : 204,
+  "responseHeaders" : {
+    "Date" : "Thu, 31 Dec 2026 09:35:30 GMT",
+    "Content-Type" : "text/plain",
+    "X-Correlation-Id" : "qa-678220cd-1b6a-40cf-9d37-ae8aae234bb2",
+    "X-Content-Type-Options" : "nosniff",
+    "X-Frame-Options" : "DENY",
+    "Content-Security-Policy" : "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy" : "no-referrer",
+    "Strict-Transport-Security" : "max-age=31536000; includeSubDomains",
+    "Cache-Control" : "no-store",
+    "Vary" : "Origin",
+    "RateLimit-Limit" : "60",
+    "RateLimit-Remaining" : "59",
+    "RateLimit-Reset" : "10",
+    "X-Served-Region" : "eu"
+  },
+  "responseBody" : "",
+  "correlationId" : "qa-678220cd-1b6a-40cf-9d37-ae8aae234bb2",
+  "contractViolations" : [ ]
+}, {
+  "sequence" : 6,
+  "startedAt" : "2026-12-31T09:35:30.601704852Z",
+  "durationMs" : 6,
+  "method" : "POST",
+  "pathTemplate" : "/v1/auth/token",
+  "url" : "http://localhost:7070/v1/auth/token",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "X-Correlation-Id" : "qa-82f865ee-6576-4345-b4c0-27c09a76f71f",
+    "Content-Type" : "application/json"
+  },
+  "requestBody" : "{\"handle\":\"qa-bb85326ddaa4\",\"password\":\"****\"}",
+  "status" : 401,
+  "responseHeaders" : {
+    "Date" : "Thu, 31 Dec 2026 09:35:30 GMT",
+    "Content-Type" : "application/problem+json",
+    "X-Correlation-Id" : "qa-82f865ee-6576-4345-b4c0-27c09a76f71f",
+    "X-Content-Type-Options" : "nosniff",
+    "X-Frame-Options" : "DENY",
+    "Content-Security-Policy" : "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy" : "no-referrer",
+    "Strict-Transport-Security" : "max-age=31536000; includeSubDomains",
+    "Cache-Control" : "no-store",
+    "Vary" : "Origin",
+    "RateLimit-Limit" : "600",
+    "RateLimit-Remaining" : "570",
+    "RateLimit-Reset" : "8",
+    "Content-Length" : "242"
+  },
+  "responseBody" : "{\"type\":\"https://reference-service.example/problems/invalid-credentials\",\"title\":\"Invalid credentials\",\"status\":401,\"detail\":\"Handle or password is wrong.\",\"instance\":\"/v1/auth/token\",\"correlationId\":\"qa-82f865ee-6576-4345-b4c0-27c09a76f71f\"}",
+  "correlationId" : "qa-82f865ee-6576-4345-b4c0-27c09a76f71f",
+  "contractViolations" : [ ]
+} ]

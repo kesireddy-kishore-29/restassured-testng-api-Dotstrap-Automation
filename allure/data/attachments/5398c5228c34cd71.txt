@@ -1,0 +1,23 @@
+#24 DELETE http://localhost:7070/v1/accounts/me
+correlation: qa-99addb4f-1ecb-42c2-84d1-c6b829e5233c
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-99addb4f-1ecb-42c2-84d1-c6b829e5233c
+Content-Type: application/json
+
+--- response: 204 in 16 ms ---
+Date: Sat, 02 Jan 2027 09:19:42 GMT
+Content-Type: text/plain
+X-Correlation-Id: qa-99addb4f-1ecb-42c2-84d1-c6b829e5233c
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: us

@@ -1,0 +1,29 @@
+#5 POST http://localhost:7070/v1/conversations
+correlation: qa-4b92e692-2184-4f06-8917-1de19c48e432
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-4b92e692-2184-4f06-8917-1de19c48e432
+Content-Type: application/json
+
+--- request body ---
+{"broken": 
+
+--- response: 400 in 14 ms ---
+Date: Sat, 02 Jan 2027 09:20:01 GMT
+Content-Type: application/problem+json
+X-Correlation-Id: qa-4b92e692-2184-4f06-8917-1de19c48e432
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 58
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 258
+
+{"type":"https://reference-service.example/problems/malformed-json","title":"Malformed JSON body","status":400,"detail":"The body is not valid JSON for this operation.","instance":"/v1/conversations","correlationId":"qa-4b92e692-2184-4f06-8917-1de19c48e432"}

@@ -1,0 +1,34 @@
+[ {
+  "sequence" : 1,
+  "startedAt" : "2026-12-29T09:44:22.291684413Z",
+  "durationMs" : 33,
+  "method" : "GET",
+  "pathTemplate" : "/v1/credits/balance",
+  "url" : "http://localhost:7070/v1/credits/balance",
+  "requestHeaders" : {
+    "Accept" : "application/json",
+    "X-Correlation-Id" : "qa-eff8876d-4156-42b3-81b7-9010022fa93d",
+    "Content-Type" : "application/json"
+  },
+  "status" : 401,
+  "responseHeaders" : {
+    "Date" : "Tue, 29 Dec 2026 09:44:22 GMT",
+    "Content-Type" : "application/problem+json",
+    "X-Correlation-Id" : "qa-eff8876d-4156-42b3-81b7-9010022fa93d",
+    "X-Content-Type-Options" : "nosniff",
+    "X-Frame-Options" : "DENY",
+    "Content-Security-Policy" : "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy" : "no-referrer",
+    "Strict-Transport-Security" : "max-age=31536000; includeSubDomains",
+    "Cache-Control" : "no-store",
+    "Vary" : "Origin",
+    "RateLimit-Limit" : "600",
+    "RateLimit-Remaining" : "478",
+    "RateLimit-Reset" : "8",
+    "WWW-Authenticate" : "Bearer",
+    "Content-Length" : "254"
+  },
+  "responseBody" : "{\"type\":\"https://reference-service.example/problems/unauthenticated\",\"title\":\"Authentication required\",\"status\":401,\"detail\":\"Send Authorization: Bearer <token>.\",\"instance\":\"/v1/credits/balance\",\"correlationId\":\"qa-eff8876d-4156-42b3-81b7-9010022fa93d\"}",
+  "correlationId" : "qa-eff8876d-4156-42b3-81b7-9010022fa93d",
+  "contractViolations" : [ ]
+} ]

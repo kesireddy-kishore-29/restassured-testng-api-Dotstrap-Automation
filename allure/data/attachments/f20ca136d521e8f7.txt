@@ -1,0 +1,22 @@
+#1 GET http://localhost:7070/health
+correlation: qa-cd9a3f7e-2faa-486d-aa12-114a7d12a7a0
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-cd9a3f7e-2faa-486d-aa12-114a7d12a7a0
+Content-Type: application/json
+
+--- response: 200 in 21 ms ---
+Date: Sat, 02 Jan 2027 09:19:43 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-cd9a3f7e-2faa-486d-aa12-114a7d12a7a0
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+Content-Length: 95
+
+{"status":"UP","version":"1.0.0","region":"eu","regions":["in","eu","us"],"faultsEnabled":true}

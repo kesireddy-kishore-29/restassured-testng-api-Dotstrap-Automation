@@ -1,0 +1,26 @@
+#11 GET http://localhost:7070/v1/credits/ledger
+correlation: qa-7a2bf9a7-e48d-413d-a08a-77128d03955b
+
+--- request headers ---
+Accept: application/json
+X-Correlation-Id: qa-7a2bf9a7-e48d-413d-a08a-77128d03955b
+Content-Type: application/json
+
+--- response: 200 in 17 ms ---
+Date: Sat, 02 Jan 2027 09:19:42 GMT
+Content-Type: application/json
+X-Correlation-Id: qa-7a2bf9a7-e48d-413d-a08a-77128d03955b
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Cache-Control: no-store
+Vary: Origin
+RateLimit-Limit: 60
+RateLimit-Remaining: 52
+RateLimit-Reset: 10
+X-Served-Region: eu
+Content-Length: 1169
+
+{"items":[{"id":"led_d3e16656-98a6-47e4-bcf2-031e13d0f54b","type":"grant","amount":5,"balanceAfter":5,"reference":"welcome-grant","createdAt":"2027-01-02T09:19:41.810422401Z"},{"id":"led_91705ec1-f283-459a-b5c3-2f32eee4830e","type":"spend","amount":-1,"balanceAfter":4,"reference":"cnv_1a4dc724-6772-4a09-bafa-3ff2e800a7a4","createdAt":"2027-01-02T09:19:41.900184490Z"},{"id":"led_f3ccc5be-8433-42b6-922f-87a214a19750","type":"spend","amount":-1,"balanceAfter":3,"reference":"msg_a85cb820-0527-4536-a7c9-d6aa726fd5f2","createdAt":"2027-01-02T09:19:41.925835235Z"},{"id":"led_f0427312-740d-4e80-8e73-372c86323357","type":"spend","amount":-1,"balanceAfter":2,"reference":"msg_f01a89fb-91ec-4a3e-b414-694c37c92a12","createdAt":"2027-01-02T09:19:41.948120351Z"},{"id":"led_c1fbf104-2d55-4ac9-908a-bbd20bd25c41","type":"spend","amount":-1,"balanceAfter":1,"reference":"msg_bf14b69f-d709-4a7c-b17d-cb8c1c92c6d9","createdAt":"2027-01-02T09:19:41.966699142Z"},{"id":"led_9a48fe09-991b-40a9-960a-6508e0222770","type":"spend","amount":-1,"balanceAfter":0,"reference":"msg_76899531-19ff-4c54-a8d1-866107c167de","createdAt":"2027-01-02T09:19:41.986659356Z"}],"total":6,"balance":0}
